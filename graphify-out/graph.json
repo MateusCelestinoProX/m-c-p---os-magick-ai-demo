@@ -699,18 +699,6 @@
       "source_location": "L31"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_go",
-      "label": "go()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "tailwindcss.js",
-      "file_type": "code",
-      "norm_label": "go()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
       "id": "assets_js_vendor_tailwindcss_gy",
       "label": "Gy()",
       "_callable": true,
@@ -757,18 +745,6 @@
       "norm_label": "hp()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L26"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_ht",
-      "label": "Ht()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "tailwindcss.js",
-      "file_type": "code",
-      "norm_label": "ht()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
     },
     {
       "id": "assets_js_vendor_tailwindcss_ia",
@@ -1251,18 +1227,6 @@
       "source_location": "L21"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_sr",
-      "label": "sr()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "tailwindcss.js",
-      "file_type": "code",
-      "norm_label": "sr()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
       "id": "assets_js_vendor_tailwindcss_ss",
       "label": "sS()",
       "_callable": true,
@@ -1743,6 +1707,54 @@
       "source_location": "L19"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_beforeafter",
+      "label": "beforeAfter()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "replace",
+      "file_type": "code",
+      "norm_label": "beforeafter()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L12"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_block",
+      "label": "block()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "replace",
+      "file_type": "code",
+      "norm_label": "block()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_body",
+      "label": "body()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "replace",
+      "file_type": "code",
+      "norm_label": "body()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_document",
+      "label": "document()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "replace",
+      "file_type": "code",
+      "norm_label": "document()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L13"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_jn",
       "label": "Jn()",
       "_callable": true,
@@ -1789,6 +1801,42 @@
       "norm_label": ".walk()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L40"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_possible",
+      "label": "possible()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "replace",
+      "file_type": "code",
+      "norm_label": "possible()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_prefixeds",
+      "label": "prefixeds()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "replace",
+      "file_type": "code",
+      "norm_label": "prefixeds()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_raw",
+      "label": "raw()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "replace",
+      "file_type": "code",
+      "norm_label": "raw()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L13"
     },
     {
       "id": "assets_js_vendor_tailwindcss_rawbeforeclose",
@@ -1899,6 +1947,18 @@
       "source_location": "L18"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_reducespaces",
+      "label": "reduceSpaces()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "replace",
+      "file_type": "code",
+      "norm_label": "reducespaces()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L41"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_replace",
       "label": "replace()",
       "_callable": true,
@@ -1921,6 +1981,30 @@
       "norm_label": "replacevalues()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L20"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_selectors",
+      "label": "selectors()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "replace",
+      "file_type": "code",
+      "norm_label": "selectors()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L22"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_vx",
+      "label": "vx()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 14,
+      "community_name": "replace",
+      "file_type": "code",
+      "norm_label": "vx()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L12"
     },
     {
       "id": "assets_js_vendor_tailwindcss_walk",
@@ -1995,208 +2079,220 @@
       "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_an",
-      "label": "An()",
+      "id": "assets_js_vendor_tailwindcss_cx",
+      "label": "cx()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "an()",
+      "norm_label": "cx()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_atrule",
-      "label": "atrule()",
+      "id": "assets_js_vendor_tailwindcss_dx",
+      "label": "dx()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "atrule()",
+      "norm_label": "dx()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L12"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_comment",
-      "label": "comment()",
+      "id": "assets_js_vendor_tailwindcss_ec",
+      "label": "ec()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "comment()",
+      "norm_label": "ec()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L13"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_emptyrule",
-      "label": "emptyRule()",
+      "id": "assets_js_vendor_tailwindcss_fx",
+      "label": "fx()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "emptyrule()",
+      "norm_label": "fx()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_end",
-      "label": "end()",
+      "id": "assets_js_vendor_tailwindcss_gx",
+      "label": "gx()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "end()",
+      "norm_label": "gx()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_endfile",
-      "label": "endFile()",
+      "id": "assets_js_vendor_tailwindcss_hs",
+      "label": "Hs()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "endfile()",
+      "norm_label": "hs()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_freesemicolon",
-      "label": "freeSemicolon()",
+      "id": "assets_js_vendor_tailwindcss_hx",
+      "label": "hx()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "freesemicolon()",
+      "norm_label": "hx()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_getposition",
-      "label": "getPosition()",
+      "id": "assets_js_vendor_tailwindcss_jr",
+      "label": "jr()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "getposition()",
+      "norm_label": "jr()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_init",
-      "label": "init()",
+      "id": "assets_js_vendor_tailwindcss_kf",
+      "label": "kf()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "init()",
+      "norm_label": "kf()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_parse",
-      "label": "parse()",
+      "id": "assets_js_vendor_tailwindcss_mx",
+      "label": "mx()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "parse()",
+      "norm_label": "mx()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_rawvalue",
-      "label": "rawValue()",
+      "id": "assets_js_vendor_tailwindcss_na",
+      "label": "na()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "rawvalue()",
+      "norm_label": "na()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L18"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_spacesandcommentsfromend",
-      "label": "spacesAndCommentsFromEnd()",
+      "id": "assets_js_vendor_tailwindcss_nn",
+      "label": "nn()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "spacesandcommentsfromend()",
+      "norm_label": "nn()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_spacesandcommentsfromstart",
-      "label": "spacesAndCommentsFromStart()",
+      "id": "assets_js_vendor_tailwindcss_px",
+      "label": "px()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "spacesandcommentsfromstart()",
+      "norm_label": "px()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_unclosedblock",
-      "label": "unclosedBlock()",
+      "id": "assets_js_vendor_tailwindcss_st",
+      "label": "St()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "unclosedblock()",
+      "norm_label": "st()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_unexpectedclose",
-      "label": "unexpectedClose()",
+      "id": "assets_js_vendor_tailwindcss_ux",
+      "label": "ux()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "unexpectedclose()",
+      "norm_label": "ux()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_unnamedatrule",
-      "label": "unnamedAtrule()",
+      "id": "assets_js_vendor_tailwindcss_we",
+      "label": "we()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "unnamedatrule()",
+      "norm_label": "we()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_yb",
-      "label": "yb()",
+      "id": "assets_js_vendor_tailwindcss_zr",
+      "label": "zr()",
       "_callable": true,
       "_origin": "ast",
       "community": 15,
-      "community_name": "parse",
+      "community_name": "hx",
       "file_type": "code",
-      "norm_label": "yb()",
+      "norm_label": "zr()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_zt",
+      "label": "Zt()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "hx",
+      "file_type": "code",
+      "norm_label": "zt()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
     },
     {
       "id": "assets_js_vendor_gsap_min_ad",
@@ -2667,148 +2763,88 @@
       "source_location": "L10"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_constructor",
-      "label": "constructor()",
+      "id": "assets_js_vendor_tailwindcss_arbitraryproperty",
+      "label": "arbitraryProperty()",
       "_callable": true,
       "_origin": "ast",
       "community": 17,
-      "community_name": "constructor",
+      "community_name": "v",
       "file_type": "code",
-      "norm_label": "constructor()",
+      "norm_label": "arbitraryproperty()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
+      "source_location": "L31"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_createtokenizer",
-      "label": "createTokenizer()",
+      "id": "assets_js_vendor_tailwindcss_create",
+      "label": "create()",
       "_callable": true,
       "_origin": "ast",
       "community": 17,
-      "community_name": "constructor",
+      "community_name": "v",
       "file_type": "code",
-      "norm_label": "createtokenizer()",
+      "norm_label": "create()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
+      "source_location": "L31"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_da",
-      "label": "da()",
+      "id": "assets_js_vendor_tailwindcss_forvariant",
+      "label": "forVariant()",
       "_callable": true,
       "_origin": "ast",
       "community": 17,
-      "community_name": "constructor",
+      "community_name": "v",
       "file_type": "code",
-      "norm_label": "da()",
+      "norm_label": "forvariant()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L18"
+      "source_location": "L31"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_mapresolve",
-      "label": "mapResolve()",
+      "id": "assets_js_vendor_tailwindcss_recordvariant",
+      "label": "recordVariant()",
       "_callable": true,
       "_origin": "ast",
       "community": 17,
-      "community_name": "constructor",
+      "community_name": "v",
       "file_type": "code",
-      "norm_label": "mapresolve()",
+      "norm_label": "recordvariant()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L21"
+      "source_location": "L31"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_positionby",
-      "label": "positionBy()",
+      "id": "assets_js_vendor_tailwindcss_recordvariants",
+      "label": "recordVariants()",
       "_callable": true,
       "_origin": "ast",
       "community": 17,
-      "community_name": "constructor",
+      "community_name": "v",
       "file_type": "code",
-      "norm_label": "positionby()",
+      "norm_label": "recordvariants()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L19"
+      "source_location": "L31"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_positioninside",
-      "label": "positionInside()",
+      "id": "assets_js_vendor_tailwindcss_tl",
+      "label": "tl()",
       "_callable": true,
       "_origin": "ast",
       "community": 17,
-      "community_name": "constructor",
+      "community_name": "v",
       "file_type": "code",
-      "norm_label": "positioninside()",
+      "norm_label": "tl()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L19"
+      "source_location": "L31"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_possible",
-      "label": "possible()",
+      "id": "assets_js_vendor_tailwindcss_v",
+      "label": "v()",
       "_callable": true,
       "_origin": "ast",
       "community": 17,
-      "community_name": "constructor",
+      "community_name": "v",
       "file_type": "code",
-      "norm_label": "possible()",
+      "norm_label": "v()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_prefixeds",
-      "label": "prefixeds()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 17,
-      "community_name": "constructor",
-      "file_type": "code",
-      "norm_label": "prefixeds()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_rangeby",
-      "label": "rangeBy()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 17,
-      "community_name": "constructor",
-      "file_type": "code",
-      "norm_label": "rangeby()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L20"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_setmessage",
-      "label": "setMessage()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 17,
-      "community_name": "constructor",
-      "file_type": "code",
-      "norm_label": "setmessage()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_wr",
-      "label": "Wr()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 17,
-      "community_name": "constructor",
-      "file_type": "code",
-      "norm_label": "wr()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L18"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_xl",
-      "label": "Xl()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 17,
-      "community_name": "constructor",
-      "file_type": "code",
-      "norm_label": "xl()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L36"
+      "source_location": "L27"
     },
     {
       "id": "assets_js_vendor_tailwindcss_b2",
@@ -2816,7 +2852,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 18,
-      "community_name": "Pf",
+      "community_name": "has",
       "file_type": "code",
       "norm_label": "b2()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -2828,35 +2864,71 @@
       "_callable": true,
       "_origin": "ast",
       "community": 18,
-      "community_name": "Pf",
+      "community_name": "has",
       "file_type": "code",
       "norm_label": "cl()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L32"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_clear",
-      "label": "clear()",
+      "id": "assets_js_vendor_tailwindcss_dc",
+      "label": "DC()",
       "_callable": true,
       "_origin": "ast",
       "community": 18,
-      "community_name": "Pf",
+      "community_name": "has",
       "file_type": "code",
-      "norm_label": "clear()",
+      "norm_label": "dc()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L27"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_has",
+      "label": "has()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 18,
+      "community_name": "has",
+      "file_type": "code",
+      "norm_label": "has()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_nn",
-      "label": "nn()",
+      "id": "assets_js_vendor_tailwindcss_hf",
+      "label": "Hf()",
       "_callable": true,
       "_origin": "ast",
       "community": 18,
-      "community_name": "Pf",
+      "community_name": "has",
       "file_type": "code",
-      "norm_label": "nn()",
+      "norm_label": "hf()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_hk",
+      "label": "hk()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 18,
+      "community_name": "has",
+      "file_type": "code",
+      "norm_label": "hk()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L25"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_mp",
+      "label": "Mp()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 18,
+      "community_name": "has",
+      "file_type": "code",
+      "norm_label": "mp()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L25"
     },
     {
       "id": "assets_js_vendor_tailwindcss_ol",
@@ -2864,23 +2936,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 18,
-      "community_name": "Pf",
+      "community_name": "has",
       "file_type": "code",
       "norm_label": "ol()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L31"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_pf",
-      "label": "Pf()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 18,
-      "community_name": "Pf",
-      "file_type": "code",
-      "norm_label": "pf()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
     },
     {
       "id": "assets_js_vendor_tailwindcss_sg",
@@ -2888,11 +2948,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 18,
-      "community_name": "Pf",
+      "community_name": "has",
       "file_type": "code",
       "norm_label": "sg()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L32"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_uf",
+      "label": "Uf()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 18,
+      "community_name": "has",
+      "file_type": "code",
+      "norm_label": "uf()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
     },
     {
       "id": "assets_js_vendor_tailwindcss_v2",
@@ -2900,23 +2972,35 @@
       "_callable": true,
       "_origin": "ast",
       "community": 18,
-      "community_name": "Pf",
+      "community_name": "has",
       "file_type": "code",
       "norm_label": "v2()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L32"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_we",
-      "label": "we()",
+      "id": "assets_js_vendor_tailwindcss_vf",
+      "label": "Vf()",
       "_callable": true,
       "_origin": "ast",
       "community": 18,
-      "community_name": "Pf",
+      "community_name": "has",
       "file_type": "code",
-      "norm_label": "we()",
+      "norm_label": "vf()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_vn",
+      "label": "Vn()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 18,
+      "community_name": "has",
+      "file_type": "code",
+      "norm_label": "vn()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L27"
     },
     {
       "id": "assets_js_vendor_tailwindcss_wi",
@@ -2924,11 +3008,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 18,
-      "community_name": "Pf",
+      "community_name": "has",
       "file_type": "code",
       "norm_label": "wi()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_x2",
+      "label": "X2()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 18,
+      "community_name": "has",
+      "file_type": "code",
+      "norm_label": "x2()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L34"
     },
     {
       "id": "assets_js_vendor_tailwindcss_xg",
@@ -2936,35 +3032,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 18,
-      "community_name": "Pf",
+      "community_name": "has",
       "file_type": "code",
       "norm_label": "xg()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L32"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_zr",
-      "label": "zr()",
+      "id": "assets_js_vendor_tailwindcss_yd",
+      "label": "yd()",
       "_callable": true,
       "_origin": "ast",
       "community": 18,
-      "community_name": "Pf",
+      "community_name": "has",
       "file_type": "code",
-      "norm_label": "zr()",
+      "norm_label": "yd()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_zs",
-      "label": "zs()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 18,
-      "community_name": "Pf",
-      "file_type": "code",
-      "norm_label": "zs()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
+      "source_location": "L27"
     },
     {
       "id": "assets_js_vendor_gsap_min_a",
@@ -3423,232 +3507,88 @@
       "source_location": "L113"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_after",
-      "label": "after()",
+      "id": "assets_js_vendor_tailwindcss_f",
+      "label": "F_()",
       "_callable": true,
       "_origin": "ast",
       "community": 20,
-      "community_name": "Pl",
+      "community_name": "ke",
       "file_type": "code",
-      "norm_label": "after()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L19"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_append",
-      "label": "append()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "append()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L20"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_bc",
-      "label": "BC()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "bc()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_before",
-      "label": "before()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "before()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L19"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_co",
-      "label": "Co()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "co()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_e2",
-      "label": "E2()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "e2()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L32"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_fc",
-      "label": "FC()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "fc()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_gd",
-      "label": "Gd()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "gd()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_hl",
-      "label": "Hl()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "hl()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L34"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_hn",
-      "label": "Hn()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "hn()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_io",
-      "label": "Io()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "io()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_j2",
-      "label": "J2()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "j2()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L34"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_ky",
-      "label": "ky()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "ky()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L34"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_pl",
-      "label": "Pl()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "pl()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L33"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_rootexit",
-      "label": "RootExit()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "rootexit()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_rule",
-      "label": "rule()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "rule()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L18"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_walkatrules",
-      "label": "walkAtRules()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "walkatrules()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L20"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_z",
-      "label": "z_()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "Pl",
-      "file_type": "code",
-      "norm_label": "z_()",
+      "norm_label": "f_()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L31"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_zh",
-      "label": "zh()",
+      "id": "assets_js_vendor_tailwindcss_fh",
+      "label": "Fh()",
       "_callable": true,
       "_origin": "ast",
       "community": 20,
-      "community_name": "Pl",
+      "community_name": "ke",
       "file_type": "code",
-      "norm_label": "zh()",
+      "norm_label": "fh()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L31"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_fs",
+      "label": "fS()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "ke",
+      "file_type": "code",
+      "norm_label": "fs()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L26"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_ke",
+      "label": "ke()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "ke",
+      "file_type": "code",
+      "norm_label": "ke()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_lr",
+      "label": "lr()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "ke",
+      "file_type": "code",
+      "norm_label": "lr()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L27"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_qo",
+      "label": "Qo()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "ke",
+      "file_type": "code",
+      "norm_label": "qo()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L27"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_va",
+      "label": "Va()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "ke",
+      "file_type": "code",
+      "norm_label": "va()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L26"
     },
     {
       "id": "assets_js_vendor_gsap_min_assertthisinitialized",
@@ -3888,7 +3828,7 @@
       "file_type": "code",
       "norm_label": ".closespecsmodal()",
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L272"
+      "source_location": "L287"
     },
     {
       "id": "assets_js_demo_showcase_demoshowcasecontroller_constructor",
@@ -3924,7 +3864,7 @@
       "file_type": "code",
       "norm_label": ".launchdemo()",
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L128"
+      "source_location": "L143"
     },
     {
       "id": "assets_js_demo_showcase_demoshowcasecontroller_openspecsmodal",
@@ -3936,7 +3876,7 @@
       "file_type": "code",
       "norm_label": ".openspecsmodal()",
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L266"
+      "source_location": "L281"
     },
     {
       "id": "assets_js_demo_showcase_demoshowcasecontroller_playharmonicchime",
@@ -3948,7 +3888,7 @@
       "file_type": "code",
       "norm_label": ".playharmonicchime()",
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L71"
+      "source_location": "L86"
     },
     {
       "id": "assets_js_demo_showcase_demoshowcasecontroller_replayintro",
@@ -3960,7 +3900,7 @@
       "file_type": "code",
       "norm_label": ".replayintro()",
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L208"
+      "source_location": "L223"
     },
     {
       "id": "assets_js_demo_showcase_demoshowcasecontroller_runinteractivetour",
@@ -3972,7 +3912,7 @@
       "file_type": "code",
       "norm_label": ".runinteractivetour()",
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L232"
+      "source_location": "L247"
     },
     {
       "id": "assets_js_demo_showcase_demoshowcasecontroller_startcountdown",
@@ -3984,7 +3924,7 @@
       "file_type": "code",
       "norm_label": ".startcountdown()",
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L104"
+      "source_location": "L119"
     },
     {
       "id": "assets_js_vendor_gsap_min_be",
@@ -4291,18 +4231,6 @@
       "source_location": "L10"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_arbitraryproperty",
-      "label": "arbitraryProperty()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 28,
-      "community_name": "J",
-      "file_type": "code",
-      "norm_label": "arbitraryproperty()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L31"
-    },
-    {
       "id": "assets_js_vendor_tailwindcss_bh",
       "label": "Bh()",
       "_callable": true,
@@ -4325,30 +4253,6 @@
       "norm_label": "cr()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_create",
-      "label": "create()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 28,
-      "community_name": "J",
-      "file_type": "code",
-      "norm_label": "create()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L31"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_forvariant",
-      "label": "forVariant()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 28,
-      "community_name": "J",
-      "file_type": "code",
-      "norm_label": "forvariant()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L31"
     },
     {
       "id": "assets_js_vendor_tailwindcss_j",
@@ -4399,14 +4303,14 @@
       "source_location": "L31"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_negative",
-      "label": "negative()",
+      "id": "assets_js_vendor_tailwindcss_jt",
+      "label": "jt()",
       "_callable": true,
       "_origin": "ast",
       "community": 28,
       "community_name": "J",
       "file_type": "code",
-      "norm_label": "negative()",
+      "norm_label": "jt()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
     },
@@ -4423,6 +4327,18 @@
       "source_location": "L27"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_qf",
+      "label": "Qf()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "J",
+      "file_type": "code",
+      "norm_label": "qf()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_qn",
       "label": "Qn()",
       "_callable": true,
@@ -4433,66 +4349,6 @@
       "norm_label": "qn()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_recordvariant",
-      "label": "recordVariant()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 28,
-      "community_name": "J",
-      "file_type": "code",
-      "norm_label": "recordvariant()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L31"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_recordvariants",
-      "label": "recordVariants()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 28,
-      "community_name": "J",
-      "file_type": "code",
-      "norm_label": "recordvariants()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L31"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_tl",
-      "label": "tl()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 28,
-      "community_name": "J",
-      "file_type": "code",
-      "norm_label": "tl()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L31"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_v",
-      "label": "v()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 28,
-      "community_name": "J",
-      "file_type": "code",
-      "norm_label": "v()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_xt",
-      "label": "xt()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 28,
-      "community_name": "J",
-      "file_type": "code",
-      "norm_label": "xt()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
     },
     {
       "id": "assets_js_vendor_tailwindcss_convertdirection",
@@ -4831,6 +4687,30 @@
       "source_location": "L40"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_add_l",
+      "label": "l()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "l()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L40"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_add_o",
+      "label": "o()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "o()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L40"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_already",
       "label": "already()",
       "_callable": true,
@@ -4843,6 +4723,54 @@
       "source_location": "L40"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_au",
+      "label": "au()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "au()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L40"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_c",
+      "label": "c()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "c()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L27"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_calcbefore",
+      "label": "calcBefore()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "calcbefore()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L37"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_check",
+      "label": "check()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "check()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L36"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_checkforwarning",
       "label": "checkForWarning()",
       "_callable": true,
@@ -4853,6 +4781,18 @@
       "norm_label": "checkforwarning()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L40"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_cleanbrackets",
+      "label": "cleanBrackets()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "cleanbrackets()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
     },
     {
       "id": "assets_js_vendor_tailwindcss_cleanfromunprefixed",
@@ -4879,6 +4819,18 @@
       "source_location": "L40"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_clear",
+      "label": "clear()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "clear()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_clonebefore",
       "label": "cloneBefore()",
       "_callable": true,
@@ -4899,6 +4851,18 @@
       "community_name": "add",
       "file_type": "code",
       "norm_label": "contain3d()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_convert",
+      "label": "convert()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "convert()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L44"
     },
@@ -4951,6 +4915,18 @@
       "source_location": "L44"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_fg",
+      "label": "Fg()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "fg()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L33"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_findprop",
       "label": "findProp()",
       "_callable": true,
@@ -4987,18 +4963,6 @@
       "source_location": "L57"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_index",
-      "label": "index()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 32,
-      "community_name": "add",
-      "file_type": "code",
-      "norm_label": "index()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L20"
-    },
-    {
       "id": "assets_js_vendor_tailwindcss_insert",
       "label": "insert()",
       "_callable": true,
@@ -5011,18 +4975,6 @@
       "source_location": "L40"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_insertbefore",
-      "label": "insertBefore()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 32,
-      "community_name": "add",
-      "file_type": "code",
-      "norm_label": "insertbefore()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L20"
-    },
-    {
       "id": "assets_js_vendor_tailwindcss_isalready",
       "label": "isAlready()",
       "_callable": true,
@@ -5033,6 +4985,18 @@
       "norm_label": "isalready()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L40"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_ishack",
+      "label": "isHack()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "ishack()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
     },
     {
       "id": "assets_js_vendor_tailwindcss_isprop",
@@ -5059,6 +5023,54 @@
       "source_location": "L44"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_keys",
+      "label": "keys()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "keys()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_l2",
+      "label": "L2()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "l2()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L33"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_maxprefixed",
+      "label": "maxPrefixed()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "maxprefixed()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L37"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_mo",
+      "label": "Mo()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "mo()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L27"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_n",
       "label": "N()",
       "_callable": true,
@@ -5083,6 +5095,78 @@
       "source_location": "L36"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_no",
+      "label": "no()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "no()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L26"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_o2",
+      "label": "O2()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "o2()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L32"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_oa",
+      "label": "OA()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "oa()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L26"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_pa",
+      "label": "Pa()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "pa()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L26"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_pa_b",
+      "label": "B()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "b()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L26"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_pf",
+      "label": "Pf()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "pf()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_prefix",
       "label": "prefix()",
       "_callable": true,
@@ -5095,6 +5179,30 @@
       "source_location": "L36"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_process",
+      "label": "process()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "process()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_restorebefore",
+      "label": "restoreBefore()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "restorebefore()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L37"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_rulevendorprefixes",
       "label": "ruleVendorPrefixes()",
       "_callable": true,
@@ -5105,6 +5213,66 @@
       "norm_label": "rulevendorprefixes()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L40"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_some",
+      "label": "some()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "some()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L20"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_split",
+      "label": "split()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "split()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L22"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_tojson",
+      "label": "toJSON()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "tojson()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L20"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_toremove",
+      "label": "toRemove()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "toremove()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_ug",
+      "label": "Ug()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 32,
+      "community_name": "add",
+      "file_type": "code",
+      "norm_label": "ug()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L33"
     },
     {
       "id": "assets_js_vendor_tailwindcss_value",
@@ -5131,196 +5299,64 @@
       "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_c2",
-      "label": "c2()",
+      "id": "assets_js_vendor_tailwindcss_wk",
+      "label": "wk()",
       "_callable": true,
       "_origin": "ast",
-      "community": 33,
-      "community_name": "push",
+      "community": 32,
+      "community_name": "add",
       "file_type": "code",
-      "norm_label": "c2()",
+      "norm_label": "wk()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L32"
+      "source_location": "L26"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_clonediv",
-      "label": "cloneDiv()",
+      "id": "assets_js_vendor_tailwindcss_zs",
+      "label": "zs()",
       "_callable": true,
       "_origin": "ast",
-      "community": 33,
-      "community_name": "push",
+      "community": 32,
+      "community_name": "add",
       "file_type": "code",
-      "norm_label": "clonediv()",
+      "norm_label": "zs()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
+      "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_colorstops",
-      "label": "colorStops()",
+      "id": "assets_js_vendor_tailwindcss_go",
+      "label": "go()",
       "_callable": true,
       "_origin": "ast",
       "community": 33,
-      "community_name": "push",
+      "community_name": "Ht",
       "file_type": "code",
-      "norm_label": "colorstops()",
+      "norm_label": "go()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
+      "source_location": "L27"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_convert",
-      "label": "convert()",
+      "id": "assets_js_vendor_tailwindcss_ht",
+      "label": "Ht()",
       "_callable": true,
       "_origin": "ast",
       "community": 33,
-      "community_name": "push",
+      "community_name": "Ht",
       "file_type": "code",
-      "norm_label": "convert()",
+      "norm_label": "ht()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
+      "source_location": "L27"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_el",
-      "label": "El()",
+      "id": "assets_js_vendor_tailwindcss_sr",
+      "label": "sr()",
       "_callable": true,
       "_origin": "ast",
       "community": 33,
-      "community_name": "push",
+      "community_name": "Ht",
       "file_type": "code",
-      "norm_label": "el()",
+      "norm_label": "sr()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L32"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_f2",
-      "label": "f2()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "push",
-      "file_type": "code",
-      "norm_label": "f2()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L32"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_m",
-      "label": "M_()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "push",
-      "file_type": "code",
-      "norm_label": "m_()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L31"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_mg",
-      "label": "mg()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "push",
-      "file_type": "code",
-      "norm_label": "mg()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L32"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_nl",
-      "label": "nl()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "push",
-      "file_type": "code",
-      "norm_label": "nl()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L31"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_olddirection",
-      "label": "oldDirection()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "push",
-      "file_type": "code",
-      "norm_label": "olddirection()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_oldwebkit",
-      "label": "oldWebkit()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "push",
-      "file_type": "code",
-      "norm_label": "oldwebkit()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_p2",
-      "label": "p2()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "push",
-      "file_type": "code",
-      "norm_label": "p2()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L32"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_push",
-      "label": "push()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "push",
-      "file_type": "code",
-      "norm_label": "push()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L20"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_save",
-      "label": "save()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "push",
-      "file_type": "code",
-      "norm_label": "save()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L40"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_w2",
-      "label": "w2()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "push",
-      "file_type": "code",
-      "norm_label": "w2()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L32"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_yg",
-      "label": "yg()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 33,
-      "community_name": "push",
-      "file_type": "code",
-      "norm_label": "yg()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L32"
+      "source_location": "L27"
     },
     {
       "id": "assets_js_vendor_tailwindcss_bluegray",
@@ -5395,172 +5431,28 @@
       "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_gsap_min_jd",
-      "label": "Jd()",
+      "id": "assets_js_vendor_tailwindcss_ca",
+      "label": "ca()",
       "_callable": true,
       "_origin": "ast",
       "community": 35,
-      "community_name": "clone",
+      "community_name": "ca",
       "file_type": "code",
-      "norm_label": "jd()",
-      "source_file": "assets/js/vendor/gsap.min.js",
-      "source_location": "L10"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_clone",
-      "label": "clone()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "clone",
-      "file_type": "code",
-      "norm_label": "clone()",
+      "norm_label": "ca()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L19"
+      "source_location": "L18"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_cloneafter",
-      "label": "cloneAfter()",
+      "id": "assets_js_vendor_tailwindcss_pd",
+      "label": "pd()",
       "_callable": true,
       "_origin": "ast",
       "community": 35,
-      "community_name": "clone",
+      "community_name": "ca",
       "file_type": "code",
-      "norm_label": "cloneafter()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L19"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_d",
-      "label": "$d()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "clone",
-      "file_type": "code",
-      "norm_label": "$d()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_each",
-      "label": "each()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "clone",
-      "file_type": "code",
-      "norm_label": "each()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L20"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_is",
-      "label": "IS()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "clone",
-      "file_type": "code",
-      "norm_label": "is()",
+      "norm_label": "pd()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L26"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_jg",
-      "label": "jg()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "clone",
-      "file_type": "code",
-      "norm_label": "jg()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L33"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_ld",
-      "label": "Ld()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "clone",
-      "file_type": "code",
-      "norm_label": "ld()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_mc",
-      "label": "MC()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "clone",
-      "file_type": "code",
-      "norm_label": "mc()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_pr",
-      "label": "pr()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "clone",
-      "file_type": "code",
-      "norm_label": "pr()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_prepend",
-      "label": "prepend()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "clone",
-      "file_type": "code",
-      "norm_label": "prepend()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L20"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_q2",
-      "label": "q2()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "clone",
-      "file_type": "code",
-      "norm_label": "q2()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L33"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_vg",
-      "label": "Vg()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "clone",
-      "file_type": "code",
-      "norm_label": "vg()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L33"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_vg_a",
-      "label": "a()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 35,
-      "community_name": "clone",
-      "file_type": "code",
-      "norm_label": "a()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L33"
     },
     {
       "id": "assets_js_vendor_tailwindcss_emitevictions",
@@ -5568,7 +5460,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 36,
-      "community_name": "_entriesAscending",
+      "community_name": "_set",
       "file_type": "code",
       "norm_label": "_emitevictions()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -5580,9 +5472,21 @@
       "_callable": true,
       "_origin": "ast",
       "community": 36,
-      "community_name": "_entriesAscending",
+      "community_name": "_set",
       "file_type": "code",
       "norm_label": "_entriesascending()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_movetorecent",
+      "label": "_moveToRecent()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 36,
+      "community_name": "_set",
+      "file_type": "code",
+      "norm_label": "_movetorecent()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
     },
@@ -5592,11 +5496,59 @@
       "_callable": true,
       "_origin": "ast",
       "community": 36,
-      "community_name": "_entriesAscending",
+      "community_name": "_set",
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_set",
+      "label": "_set()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 36,
+      "community_name": "_set",
+      "file_type": "code",
+      "norm_label": "_set()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_gsap_min_jd",
+      "label": "Jd()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "jd()",
+      "source_file": "assets/js/vendor/gsap.min.js",
+      "source_location": "L10"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_after",
+      "label": "after()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "after()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L19"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_append",
+      "label": "append()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "append()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L20"
     },
     {
       "id": "assets_js_vendor_tailwindcss_as",
@@ -5604,23 +5556,131 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "as()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L31"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_check",
-      "label": "check()",
+      "id": "assets_js_vendor_tailwindcss_bc",
+      "label": "BC()",
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
-      "norm_label": "check()",
+      "norm_label": "bc()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L36"
+      "source_location": "L27"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_before",
+      "label": "before()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "before()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L19"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_c2",
+      "label": "c2()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "c2()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L32"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_cc",
+      "label": "Cc()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "cc()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L20"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_clone",
+      "label": "clone()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "clone()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L19"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_cloneafter",
+      "label": "cloneAfter()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "cloneafter()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L19"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_clonediv",
+      "label": "cloneDiv()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "clonediv()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_co",
+      "label": "Co()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "co()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L27"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_colorstops",
+      "label": "colorStops()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "colorstops()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_d",
+      "label": "$d()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "$d()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L27"
     },
     {
       "id": "assets_js_vendor_tailwindcss_dr",
@@ -5628,9 +5688,81 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "dr()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L27"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_e2",
+      "label": "E2()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "e2()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L32"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_each",
+      "label": "each()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "each()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L20"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_el",
+      "label": "El()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "el()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L32"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_f2",
+      "label": "f2()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "f2()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L32"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_fc",
+      "label": "FC()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "fc()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L27"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_gd",
+      "label": "Gd()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "gd()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L27"
     },
@@ -5640,11 +5772,35 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "gl()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L34"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_hl",
+      "label": "Hl()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "hl()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L34"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_hn",
+      "label": "Hn()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "hn()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L27"
     },
     {
       "id": "assets_js_vendor_tailwindcss_i",
@@ -5652,11 +5808,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "i_()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L31"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_index",
+      "label": "index()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "index()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L20"
     },
     {
       "id": "assets_js_vendor_tailwindcss_insertafter",
@@ -5664,23 +5832,47 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "insertafter()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L20"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_ishack",
-      "label": "isHack()",
+      "id": "assets_js_vendor_tailwindcss_insertbefore",
+      "label": "insertBefore()",
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
-      "norm_label": "ishack()",
+      "norm_label": "insertbefore()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
+      "source_location": "L20"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_io",
+      "label": "Io()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "io()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L27"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_is",
+      "label": "IS()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "is()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L26"
     },
     {
       "id": "assets_js_vendor_tailwindcss_isnot",
@@ -5688,7 +5880,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "isnot()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -5700,23 +5892,107 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "isor()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L44"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_jt",
-      "label": "jt()",
+      "id": "assets_js_vendor_tailwindcss_j2",
+      "label": "J2()",
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
-      "norm_label": "jt()",
+      "norm_label": "j2()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
+      "source_location": "L34"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_jg",
+      "label": "jg()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "jg()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L33"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_ky",
+      "label": "ky()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "ky()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L34"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_ld",
+      "label": "Ld()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "ld()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L27"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_m",
+      "label": "M_()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "m_()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L31"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_markdirty",
+      "label": "markDirty()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "markdirty()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L19"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_mc",
+      "label": "MC()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "mc()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L27"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_mg",
+      "label": "mg()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "mg()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L32"
     },
     {
       "id": "assets_js_vendor_tailwindcss_nd",
@@ -5724,11 +6000,47 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "nd()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L26"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_nl",
+      "label": "nl()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "nl()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L31"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_normalize",
+      "label": "normalize()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "normalize()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L20"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_normalizeunit",
+      "label": "normalizeUnit()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "normalizeunit()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
     },
     {
       "id": "assets_js_vendor_tailwindcss_nt_tostring",
@@ -5736,23 +6048,107 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": ".tostring()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L40"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_qf",
-      "label": "Qf()",
+      "id": "assets_js_vendor_tailwindcss_olddirection",
+      "label": "oldDirection()",
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
-      "norm_label": "qf()",
+      "norm_label": "olddirection()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
+      "source_location": "L44"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_oldwebkit",
+      "label": "oldWebkit()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "oldwebkit()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_p2",
+      "label": "p2()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "p2()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L32"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_pl",
+      "label": "Pl()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "pl()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L33"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_pr",
+      "label": "pr()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "pr()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L27"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_prepend",
+      "label": "prepend()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "prepend()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L20"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_push",
+      "label": "push()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "push()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L20"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_q2",
+      "label": "q2()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "q2()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L33"
     },
     {
       "id": "assets_js_vendor_tailwindcss_remove",
@@ -5760,11 +6156,35 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "remove()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L20"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_removechild",
+      "label": "removeChild()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "removechild()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L20"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_replacefirst",
+      "label": "replaceFirst()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "replacefirst()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
     },
     {
       "id": "assets_js_vendor_tailwindcss_replacewith",
@@ -5772,7 +6192,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "replacewith()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -5784,11 +6204,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "root()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L18"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_rootexit",
+      "label": "RootExit()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "rootexit()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L27"
     },
     {
       "id": "assets_js_vendor_tailwindcss_rs",
@@ -5796,11 +6228,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "rs()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L27"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_rule",
+      "label": "rule()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "rule()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L18"
     },
     {
       "id": "assets_js_vendor_tailwindcss_s",
@@ -5808,7 +6252,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "s()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -5820,11 +6264,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "i()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L27"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_save",
+      "label": "save()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "save()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L40"
     },
     {
       "id": "assets_js_vendor_tailwindcss_te",
@@ -5832,23 +6288,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "te()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_toremove",
-      "label": "toRemove()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 37,
-      "community_name": "remove",
-      "file_type": "code",
-      "norm_label": "toremove()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
     },
     {
       "id": "assets_js_vendor_tailwindcss_uo",
@@ -5856,7 +6300,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "uo()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -5868,11 +6312,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "ur()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L27"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_use",
+      "label": "use()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "use()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
     },
     {
       "id": "assets_js_vendor_tailwindcss_v5",
@@ -5880,7 +6336,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "v5()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -5892,11 +6348,35 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "values()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_vg",
+      "label": "Vg()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "vg()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L33"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_vg_a",
+      "label": "a()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "a()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L33"
     },
     {
       "id": "assets_js_vendor_tailwindcss_w",
@@ -5904,11 +6384,35 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "w_()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L27"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_w2",
+      "label": "w2()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "w2()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L32"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_walkatrules",
+      "label": "walkAtRules()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "walkatrules()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L20"
     },
     {
       "id": "assets_js_vendor_tailwindcss_walkrules",
@@ -5916,7 +6420,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "walkrules()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -5928,7 +6432,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "withhackvalue()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -5940,11 +6444,47 @@
       "_callable": true,
       "_origin": "ast",
       "community": 37,
-      "community_name": "remove",
+      "community_name": "push",
       "file_type": "code",
       "norm_label": "xs()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_yg",
+      "label": "yg()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "yg()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L32"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_z",
+      "label": "z_()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "z_()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L31"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_zh",
+      "label": "zh()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 37,
+      "community_name": "push",
+      "file_type": "code",
+      "norm_label": "zh()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L31"
     },
     {
       "id": "assets_js_vendor_tailwindcss_aa",
@@ -6163,340 +6703,16 @@
       "source_location": "L84"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_add_l",
-      "label": "l()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 40,
-      "community_name": "some",
-      "file_type": "code",
-      "norm_label": "l()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L40"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_add_o",
-      "label": "o()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 40,
-      "community_name": "some",
-      "file_type": "code",
-      "norm_label": "o()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L40"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_au",
-      "label": "au()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 40,
-      "community_name": "some",
-      "file_type": "code",
-      "norm_label": "au()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L40"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_c",
-      "label": "c()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 40,
-      "community_name": "some",
-      "file_type": "code",
-      "norm_label": "c()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_keys",
-      "label": "keys()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 40,
-      "community_name": "some",
-      "file_type": "code",
-      "norm_label": "keys()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_l2",
-      "label": "L2()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 40,
-      "community_name": "some",
-      "file_type": "code",
-      "norm_label": "l2()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L33"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_no",
-      "label": "no()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 40,
-      "community_name": "some",
-      "file_type": "code",
-      "norm_label": "no()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L26"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_oa",
-      "label": "OA()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 40,
-      "community_name": "some",
-      "file_type": "code",
-      "norm_label": "oa()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L26"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_pa",
-      "label": "Pa()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 40,
-      "community_name": "some",
-      "file_type": "code",
-      "norm_label": "pa()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L26"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_pa_b",
-      "label": "B()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 40,
-      "community_name": "some",
-      "file_type": "code",
-      "norm_label": "b()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L26"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_some",
-      "label": "some()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 40,
-      "community_name": "some",
-      "file_type": "code",
-      "norm_label": "some()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L20"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_tojson",
-      "label": "toJSON()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 40,
-      "community_name": "some",
-      "file_type": "code",
-      "norm_label": "tojson()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L20"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_wk",
-      "label": "wk()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 40,
-      "community_name": "some",
-      "file_type": "code",
-      "norm_label": "wk()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L26"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_beforeafter",
-      "label": "beforeAfter()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "process",
-      "file_type": "code",
-      "norm_label": "beforeafter()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L12"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_block",
-      "label": "block()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "process",
-      "file_type": "code",
-      "norm_label": "block()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_body",
-      "label": "body()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "process",
-      "file_type": "code",
-      "norm_label": "body()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_calcbefore",
-      "label": "calcBefore()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "process",
-      "file_type": "code",
-      "norm_label": "calcbefore()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L37"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_cleanbrackets",
-      "label": "cleanBrackets()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "process",
-      "file_type": "code",
-      "norm_label": "cleanbrackets()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_document",
-      "label": "document()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "process",
-      "file_type": "code",
-      "norm_label": "document()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_maxprefixed",
-      "label": "maxPrefixed()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "process",
-      "file_type": "code",
-      "norm_label": "maxprefixed()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L37"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_process",
-      "label": "process()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "process",
-      "file_type": "code",
-      "norm_label": "process()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_raw",
-      "label": "raw()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "process",
-      "file_type": "code",
-      "norm_label": "raw()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_reducespaces",
-      "label": "reduceSpaces()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "process",
-      "file_type": "code",
-      "norm_label": "reducespaces()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L41"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_restorebefore",
-      "label": "restoreBefore()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "process",
-      "file_type": "code",
-      "norm_label": "restorebefore()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L37"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_selectors",
-      "label": "selectors()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "process",
-      "file_type": "code",
-      "norm_label": "selectors()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L22"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_vx",
-      "label": "vx()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 41,
-      "community_name": "process",
-      "file_type": "code",
-      "norm_label": "vx()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L12"
-    },
-    {
       "id": "assets_js_vendor_tailwindcss_delete",
       "label": "delete()",
       "_callable": true,
       "_origin": "ast",
       "community": 43,
-      "community_name": "split",
+      "community_name": "yo",
       "file_type": "code",
       "norm_label": "delete()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_fg",
-      "label": "Fg()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 43,
-      "community_name": "split",
-      "file_type": "code",
-      "norm_label": "fg()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L33"
     },
     {
       "id": "assets_js_vendor_tailwindcss_h",
@@ -6504,7 +6720,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 43,
-      "community_name": "split",
+      "community_name": "yo",
       "file_type": "code",
       "norm_label": "h_()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -6516,7 +6732,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 43,
-      "community_name": "split",
+      "community_name": "yo",
       "file_type": "code",
       "norm_label": "il()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -6528,35 +6744,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 43,
-      "community_name": "split",
+      "community_name": "yo",
       "file_type": "code",
       "norm_label": "ko()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L31"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_mo",
-      "label": "Mo()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 43,
-      "community_name": "split",
-      "file_type": "code",
-      "norm_label": "mo()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_o2",
-      "label": "O2()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 43,
-      "community_name": "split",
-      "file_type": "code",
-      "norm_label": "o2()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L32"
     },
     {
       "id": "assets_js_vendor_tailwindcss_prev",
@@ -6564,23 +6756,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 43,
-      "community_name": "split",
+      "community_name": "yo",
       "file_type": "code",
       "norm_label": "prev()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L20"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_split",
-      "label": "split()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 43,
-      "community_name": "split",
-      "file_type": "code",
-      "norm_label": "split()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L22"
     },
     {
       "id": "assets_js_vendor_tailwindcss_u",
@@ -6588,23 +6768,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 43,
-      "community_name": "split",
+      "community_name": "yo",
       "file_type": "code",
       "norm_label": "u_()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L31"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_ug",
-      "label": "Ug()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 43,
-      "community_name": "split",
-      "file_type": "code",
-      "norm_label": "ug()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L33"
     },
     {
       "id": "assets_js_vendor_tailwindcss_uh",
@@ -6612,7 +6780,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 43,
-      "community_name": "split",
+      "community_name": "yo",
       "file_type": "code",
       "norm_label": "uh()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -6624,7 +6792,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 43,
-      "community_name": "split",
+      "community_name": "yo",
       "file_type": "code",
       "norm_label": "yo()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -6835,18 +7003,6 @@
       "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_cx",
-      "label": "cx()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "cx()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
       "id": "assets_js_vendor_tailwindcss_cy",
       "label": "cy()",
       "_callable": true,
@@ -6871,30 +7027,6 @@
       "source_location": "L34"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_dm",
-      "label": "dm()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "dm()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L31"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_dx",
-      "label": "dx()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "dx()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
       "id": "assets_js_vendor_tailwindcss_dy",
       "label": "dy()",
       "_callable": true,
@@ -6905,30 +7037,6 @@
       "norm_label": "dy()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L34"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_ec",
-      "label": "ec()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "ec()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_ee",
-      "label": "eE()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "ee()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L31"
     },
     {
       "id": "assets_js_vendor_tailwindcss_error",
@@ -6943,18 +7051,6 @@
       "source_location": "L19"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_fh",
-      "label": "Fh()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "fh()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L31"
-    },
-    {
       "id": "assets_js_vendor_tailwindcss_fromoffset",
       "label": "fromOffset()",
       "_callable": true,
@@ -6965,18 +7061,6 @@
       "norm_label": "fromoffset()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L20"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_fx",
-      "label": "fx()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "fx()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
     },
     {
       "id": "assets_js_vendor_tailwindcss_fy",
@@ -7015,54 +7099,6 @@
       "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_gx",
-      "label": "gx()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "gx()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_hm",
-      "label": "hm()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "hm()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L31"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_hs",
-      "label": "Hs()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "hs()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_hx",
-      "label": "hx()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "hx()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
       "id": "assets_js_vendor_tailwindcss_je",
       "label": "Je()",
       "_callable": true,
@@ -7075,54 +7111,6 @@
       "source_location": "L1"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_jr",
-      "label": "jr()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "jr()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_ke",
-      "label": "ke()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "ke()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_kf",
-      "label": "kf()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "kf()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_lr",
-      "label": "lr()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "lr()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
       "id": "assets_js_vendor_tailwindcss_mh",
       "label": "mh()",
       "_callable": true,
@@ -7133,30 +7121,6 @@
       "norm_label": "mh()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_mx",
-      "label": "mx()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "mx()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_na",
-      "label": "na()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "na()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
     },
     {
       "id": "assets_js_vendor_tailwindcss_origin",
@@ -7183,28 +7147,28 @@
       "source_location": "L34"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_px",
-      "label": "px()",
+      "id": "assets_js_vendor_tailwindcss_positionby",
+      "label": "positionBy()",
       "_callable": true,
       "_origin": "ast",
       "community": 46,
       "community_name": "r",
       "file_type": "code",
-      "norm_label": "px()",
+      "norm_label": "positionby()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
+      "source_location": "L19"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_qo",
-      "label": "Qo()",
+      "id": "assets_js_vendor_tailwindcss_positioninside",
+      "label": "positionInside()",
       "_callable": true,
       "_origin": "ast",
       "community": 46,
       "community_name": "r",
       "file_type": "code",
-      "norm_label": "qo()",
+      "norm_label": "positioninside()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
+      "source_location": "L19"
     },
     {
       "id": "assets_js_vendor_tailwindcss_r",
@@ -7219,6 +7183,18 @@
       "source_location": "L1"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_rangeby",
+      "label": "rangeBy()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 46,
+      "community_name": "r",
+      "file_type": "code",
+      "norm_label": "rangeby()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L20"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_rt",
       "label": "Rt()",
       "_callable": true,
@@ -7229,18 +7205,6 @@
       "norm_label": "rt()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_st",
-      "label": "St()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "st()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
     },
     {
       "id": "assets_js_vendor_tailwindcss_ts",
@@ -7267,18 +7231,6 @@
       "source_location": "L27"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_ux",
-      "label": "ux()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "ux()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
       "id": "assets_js_vendor_tailwindcss_wl",
       "label": "Wl()",
       "_callable": true,
@@ -7303,28 +7255,16 @@
       "source_location": "L34"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_x",
-      "label": "X()",
+      "id": "assets_js_vendor_tailwindcss_wr",
+      "label": "Wr()",
       "_callable": true,
       "_origin": "ast",
       "community": 46,
       "community_name": "r",
       "file_type": "code",
-      "norm_label": "x()",
+      "norm_label": "wr()",
       "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_zt",
-      "label": "Zt()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 46,
-      "community_name": "r",
-      "file_type": "code",
-      "norm_label": "zt()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
+      "source_location": "L18"
     },
     {
       "id": "android_app_src_main_java_com_mcpos_magickai_mainactivity_mainactivity_oncreate",
@@ -7377,270 +7317,6 @@
       "norm_label": ".oncreate()",
       "source_file": "android/app/src/main/java/com/mcpos/magickai/MainActivity.java",
       "source_location": "L11"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_ax",
-      "label": "ax()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "_t",
-      "file_type": "code",
-      "norm_label": "ax()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_ea",
-      "label": "ea()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "_t",
-      "file_type": "code",
-      "norm_label": "ea()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_lx",
-      "label": "lx()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "_t",
-      "file_type": "code",
-      "norm_label": "lx()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_qe",
-      "label": "qe()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "_t",
-      "file_type": "code",
-      "norm_label": "qe()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_sx",
-      "label": "sx()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "_t",
-      "file_type": "code",
-      "norm_label": "sx()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_t",
-      "label": "_t()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "_t",
-      "file_type": "code",
-      "norm_label": "_t()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_t_tostring",
-      "label": ".toString()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "_t",
-      "file_type": "code",
-      "norm_label": ".tostring()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L34"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_t_walk",
-      "label": ".walk()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "_t",
-      "file_type": "code",
-      "norm_label": ".walk()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L34"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_ta",
-      "label": "ta()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "_t",
-      "file_type": "code",
-      "norm_label": "ta()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_tn",
-      "label": "tn()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "_t",
-      "file_type": "code",
-      "norm_label": "tn()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_xf",
-      "label": "Xf()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "_t",
-      "file_type": "code",
-      "norm_label": "xf()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_yf",
-      "label": "Yf()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "_t",
-      "file_type": "code",
-      "norm_label": "yf()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_decl",
-      "label": "decl()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "decl",
-      "file_type": "code",
-      "norm_label": "decl()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L13"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_l1",
-      "label": "l1()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "decl",
-      "file_type": "code",
-      "norm_label": "l1()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_load",
-      "label": "load()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "decl",
-      "file_type": "code",
-      "norm_label": "load()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L36"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_other",
-      "label": "other()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "decl",
-      "file_type": "code",
-      "norm_label": "other()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_precheckmissedsemicolon",
-      "label": "precheckMissedSemicolon()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "decl",
-      "file_type": "code",
-      "norm_label": "precheckmissedsemicolon()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_preprocess",
-      "label": "preprocess()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "decl",
-      "file_type": "code",
-      "norm_label": "preprocess()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_spacesfromend",
-      "label": "spacesFromEnd()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "decl",
-      "file_type": "code",
-      "norm_label": "spacesfromend()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_stringfrom",
-      "label": "stringFrom()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "decl",
-      "file_type": "code",
-      "norm_label": "stringfrom()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_unclosedbracket",
-      "label": "unclosedBracket()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "decl",
-      "file_type": "code",
-      "norm_label": "unclosedbracket()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_unknownword",
-      "label": "unknownWord()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 49,
-      "community_name": "decl",
-      "file_type": "code",
-      "norm_label": "unknownword()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
     },
     {
       "id": "assets_js_hypnotic_canvas_chaosphereengine_animate",
@@ -7748,7 +7424,7 @@
       "file_type": "code",
       "norm_label": ".initshaderprogram()",
       "source_file": "assets/js/hypnotic_canvas.js",
-      "source_location": "L252"
+      "source_location": "L267"
     },
     {
       "id": "assets_js_hypnotic_canvas_hypnoticstageengine_loop",
@@ -7760,7 +7436,7 @@
       "file_type": "code",
       "norm_label": ".loop()",
       "source_file": "assets/js/hypnotic_canvas.js",
-      "source_location": "L453"
+      "source_location": "L489"
     },
     {
       "id": "assets_js_hypnotic_canvas_hypnoticstageengine_resize",
@@ -7772,7 +7448,7 @@
       "file_type": "code",
       "norm_label": ".resize()",
       "source_file": "assets/js/hypnotic_canvas.js",
-      "source_location": "L221"
+      "source_location": "L236"
     },
     {
       "id": "assets_js_hypnotic_canvas_hypnoticstageengine_start",
@@ -7784,7 +7460,7 @@
       "file_type": "code",
       "norm_label": ".start()",
       "source_file": "assets/js/hypnotic_canvas.js",
-      "source_location": "L232"
+      "source_location": "L247"
     },
     {
       "id": "assets_js_hypnotic_canvas_hypnoticstageengine_stop",
@@ -7796,199 +7472,7 @@
       "file_type": "code",
       "norm_label": ".stop()",
       "source_file": "assets/js/hypnotic_canvas.js",
-      "source_location": "L242"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_isstretch",
-      "label": "isStretch()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 50,
-      "community_name": "prefixed",
-      "file_type": "code",
-      "norm_label": "isstretch()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_movetorecent",
-      "label": "_moveToRecent()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 50,
-      "community_name": "prefixed",
-      "file_type": "code",
-      "norm_label": "_movetorecent()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_old",
-      "label": "old()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 50,
-      "community_name": "prefixed",
-      "file_type": "code",
-      "norm_label": "old()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L40"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_prefixed",
-      "label": "prefixed()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 50,
-      "community_name": "prefixed",
-      "file_type": "code",
-      "norm_label": "prefixed()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L36"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_prefixer",
-      "label": "prefixer()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 50,
-      "community_name": "prefixed",
-      "file_type": "code",
-      "norm_label": "prefixer()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_regexp",
-      "label": "regexp()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 50,
-      "community_name": "prefixed",
-      "file_type": "code",
-      "norm_label": "regexp()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L40"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_set",
-      "label": "_set()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 50,
-      "community_name": "prefixed",
-      "file_type": "code",
-      "norm_label": "_set()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_v0",
-      "label": "V0()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 50,
-      "community_name": "prefixed",
-      "file_type": "code",
-      "norm_label": "v0()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_virtual",
-      "label": "virtual()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 50,
-      "community_name": "prefixed",
-      "file_type": "code",
-      "norm_label": "virtual()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_cc",
-      "label": "Cc()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 51,
-      "community_name": "normalize",
-      "file_type": "code",
-      "norm_label": "cc()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L20"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_markdirty",
-      "label": "markDirty()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 51,
-      "community_name": "normalize",
-      "file_type": "code",
-      "norm_label": "markdirty()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L19"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_normalize",
-      "label": "normalize()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 51,
-      "community_name": "normalize",
-      "file_type": "code",
-      "norm_label": "normalize()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L20"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_normalizeunit",
-      "label": "normalizeUnit()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 51,
-      "community_name": "normalize",
-      "file_type": "code",
-      "norm_label": "normalizeunit()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_removechild",
-      "label": "removeChild()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 51,
-      "community_name": "normalize",
-      "file_type": "code",
-      "norm_label": "removechild()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L20"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_replacefirst",
-      "label": "replaceFirst()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 51,
-      "community_name": "normalize",
-      "file_type": "code",
-      "norm_label": "replacefirst()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L44"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_use",
-      "label": "use()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 51,
-      "community_name": "normalize",
-      "file_type": "code",
-      "norm_label": "use()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L23"
+      "source_location": "L257"
     },
     {
       "id": "assets_js_vendor_tailwindcss_group",
@@ -8063,40 +7547,16 @@
       "source_location": "L36"
     },
     {
-      "id": "assets_js_vendor_tailwindcss_ca",
-      "label": "ca()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "has",
-      "file_type": "code",
-      "norm_label": "ca()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L18"
-    },
-    {
       "id": "assets_js_vendor_tailwindcss_cs",
       "label": "cs()",
       "_callable": true,
       "_origin": "ast",
       "community": 53,
-      "community_name": "has",
+      "community_name": "get",
       "file_type": "code",
       "norm_label": "cs()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L31"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_dc",
-      "label": "DC()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "has",
-      "file_type": "code",
-      "norm_label": "dc()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
     },
     {
       "id": "assets_js_vendor_tailwindcss_deleteifexpired",
@@ -8104,7 +7564,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 53,
-      "community_name": "has",
+      "community_name": "get",
       "file_type": "code",
       "norm_label": "_deleteifexpired()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -8116,35 +7576,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 53,
-      "community_name": "has",
+      "community_name": "get",
       "file_type": "code",
       "norm_label": "entriesdescending()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_f",
-      "label": "F_()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "has",
-      "file_type": "code",
-      "norm_label": "f_()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L31"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_fs",
-      "label": "fS()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "has",
-      "file_type": "code",
-      "norm_label": "fs()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L26"
     },
     {
       "id": "assets_js_vendor_tailwindcss_get",
@@ -8152,7 +7588,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 53,
-      "community_name": "has",
+      "community_name": "get",
       "file_type": "code",
       "norm_label": "get()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -8164,7 +7600,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 53,
-      "community_name": "has",
+      "community_name": "get",
       "file_type": "code",
       "norm_label": "_getitemvalue()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -8176,47 +7612,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 53,
-      "community_name": "has",
+      "community_name": "get",
       "file_type": "code",
       "norm_label": "_getordeleteifexpired()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_has",
-      "label": "has()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "has",
-      "file_type": "code",
-      "norm_label": "has()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_hf",
-      "label": "Hf()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "has",
-      "file_type": "code",
-      "norm_label": "hf()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_hk",
-      "label": "hk()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "has",
-      "file_type": "code",
-      "norm_label": "hk()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L25"
     },
     {
       "id": "assets_js_vendor_tailwindcss_jh",
@@ -8224,35 +7624,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 53,
-      "community_name": "has",
+      "community_name": "get",
       "file_type": "code",
       "norm_label": "jh()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L31"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_mp",
-      "label": "Mp()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "has",
-      "file_type": "code",
-      "norm_label": "mp()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L25"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_pd",
-      "label": "pd()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "has",
-      "file_type": "code",
-      "norm_label": "pd()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L26"
     },
     {
       "id": "assets_js_vendor_tailwindcss_peek",
@@ -8260,7 +7636,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 53,
-      "community_name": "has",
+      "community_name": "get",
       "file_type": "code",
       "norm_label": "_peek()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -8272,7 +7648,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 53,
-      "community_name": "has",
+      "community_name": "get",
       "file_type": "code",
       "norm_label": "ph()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -8284,7 +7660,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 53,
-      "community_name": "has",
+      "community_name": "get",
       "file_type": "code",
       "norm_label": "q_()",
       "source_file": "assets/js/vendor/tailwindcss.js",
@@ -8296,45 +7672,9 @@
       "_callable": true,
       "_origin": "ast",
       "community": 53,
-      "community_name": "has",
+      "community_name": "get",
       "file_type": "code",
       "norm_label": "[symbol.iterator]()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_uf",
-      "label": "Uf()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "has",
-      "file_type": "code",
-      "norm_label": "uf()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_va",
-      "label": "Va()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "has",
-      "file_type": "code",
-      "norm_label": "va()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L26"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_vf",
-      "label": "Vf()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "has",
-      "file_type": "code",
-      "norm_label": "vf()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
     },
@@ -8344,47 +7684,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 53,
-      "community_name": "has",
+      "community_name": "get",
       "file_type": "code",
       "norm_label": "vh()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L31"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_vn",
-      "label": "Vn()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "has",
-      "file_type": "code",
-      "norm_label": "vn()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_x2",
-      "label": "X2()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "has",
-      "file_type": "code",
-      "norm_label": "x2()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L34"
-    },
-    {
-      "id": "assets_js_vendor_tailwindcss_yd",
-      "label": "yd()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "has",
-      "file_type": "code",
-      "norm_label": "yd()",
-      "source_file": "assets/js/vendor/tailwindcss.js",
-      "source_location": "L27"
     },
     {
       "id": "assets_js_vendor_gsap_min_y",
@@ -8397,6 +7701,30 @@
       "norm_label": "y()",
       "source_file": "assets/js/vendor/gsap.min.js",
       "source_location": "L10"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_an",
+      "label": "An()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "an()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_atrule",
+      "label": "atrule()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "atrule()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L12"
     },
     {
       "id": "assets_js_vendor_tailwindcss_b",
@@ -8435,6 +7763,42 @@
       "source_location": "L21"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_comment",
+      "label": "comment()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "comment()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L13"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_constructor",
+      "label": "constructor()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "constructor()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_createtokenizer",
+      "label": "createTokenizer()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "createtokenizer()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_d2",
       "label": "d2()",
       "_callable": true,
@@ -8445,6 +7809,30 @@
       "norm_label": "d2()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L32"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_da",
+      "label": "da()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "da()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L18"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_decl",
+      "label": "decl()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "decl()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L13"
     },
     {
       "id": "assets_js_vendor_tailwindcss_dr_i",
@@ -8483,6 +7871,66 @@
       "source_location": "L22"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_emptyrule",
+      "label": "emptyRule()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "emptyrule()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_end",
+      "label": "end()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "end()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_endfile",
+      "label": "endFile()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "endfile()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_freesemicolon",
+      "label": "freeSemicolon()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "freesemicolon()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_getposition",
+      "label": "getPosition()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "getposition()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_h2",
       "label": "h2()",
       "_callable": true,
@@ -8505,6 +7953,30 @@
       "norm_label": "i2()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L33"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_init",
+      "label": "init()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "init()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_isstretch",
+      "label": "isStretch()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "isstretch()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
     },
     {
       "id": "assets_js_vendor_tailwindcss_j_c",
@@ -8543,6 +8015,30 @@
       "source_location": "L27"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_l1",
+      "label": "l1()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "l1()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_load",
+      "label": "load()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "load()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L36"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_ly",
       "label": "ly()",
       "_callable": true,
@@ -8553,6 +8049,18 @@
       "norm_label": "ly()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L34"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_mapresolve",
+      "label": "mapResolve()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "mapresolve()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L21"
     },
     {
       "id": "assets_js_vendor_tailwindcss_mt",
@@ -8567,6 +8075,42 @@
       "source_location": "L27"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_old",
+      "label": "old()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "old()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L40"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_other",
+      "label": "other()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "other()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_parse",
+      "label": "parse()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "parse()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_pm",
       "label": "pm()",
       "_callable": true,
@@ -8579,6 +8123,90 @@
       "source_location": "L31"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_precheckmissedsemicolon",
+      "label": "precheckMissedSemicolon()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "precheckmissedsemicolon()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_prefixed",
+      "label": "prefixed()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "prefixed()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L36"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_prefixer",
+      "label": "prefixer()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "prefixer()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_preprocess",
+      "label": "preprocess()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "preprocess()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_rawvalue",
+      "label": "rawValue()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "rawvalue()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L18"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_regexp",
+      "label": "regexp()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "regexp()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L40"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_setmessage",
+      "label": "setMessage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "setmessage()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_showsourcecode",
       "label": "showSourceCode()",
       "_callable": true,
@@ -8589,6 +8217,54 @@
       "norm_label": "showsourcecode()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_spacesandcommentsfromend",
+      "label": "spacesAndCommentsFromEnd()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "spacesandcommentsfromend()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_spacesandcommentsfromstart",
+      "label": "spacesAndCommentsFromStart()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "spacesandcommentsfromstart()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_spacesfromend",
+      "label": "spacesFromEnd()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "spacesfromend()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_stringfrom",
+      "label": "stringFrom()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "stringfrom()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
     },
     {
       "id": "assets_js_vendor_tailwindcss_tostring",
@@ -8615,6 +8291,66 @@
       "source_location": "L31"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_unclosedblock",
+      "label": "unclosedBlock()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "unclosedblock()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_unclosedbracket",
+      "label": "unclosedBracket()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "unclosedbracket()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_unexpectedclose",
+      "label": "unexpectedClose()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "unexpectedclose()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_unknownword",
+      "label": "unknownWord()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "unknownword()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_unnamedatrule",
+      "label": "unnamedAtrule()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "unnamedatrule()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L23"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_uy",
       "label": "uy()",
       "_callable": true,
@@ -8625,6 +8361,54 @@
       "norm_label": "uy()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L34"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_v0",
+      "label": "V0()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "v0()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_virtual",
+      "label": "virtual()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "virtual()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_xl",
+      "label": "Xl()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "xl()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L36"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_yb",
+      "label": "yb()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 54,
+      "community_name": "i",
+      "file_type": "code",
+      "norm_label": "yb()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L44"
     },
     {
       "id": "assets_js_vendor_tailwindcss_yv_s",
@@ -8879,6 +8663,42 @@
       "source_location": "L31"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_dm",
+      "label": "dm()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 59,
+      "community_name": "sort",
+      "file_type": "code",
+      "norm_label": "dm()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L31"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_ee",
+      "label": "eE()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 59,
+      "community_name": "sort",
+      "file_type": "code",
+      "norm_label": "ee()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L31"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_hm",
+      "label": "hm()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 59,
+      "community_name": "sort",
+      "file_type": "code",
+      "norm_label": "hm()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L31"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_lh",
       "label": "Lh()",
       "_callable": true,
@@ -8987,6 +8807,18 @@
       "source_location": "L33"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_x",
+      "label": "X()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 59,
+      "community_name": "sort",
+      "file_type": "code",
+      "norm_label": "x()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_a",
       "label": "_a()",
       "_callable": true,
@@ -9011,6 +8843,18 @@
       "source_location": "L31"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_ax",
+      "label": "ax()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "K",
+      "file_type": "code",
+      "norm_label": "ax()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_bf",
       "label": "Bf()",
       "_callable": true,
@@ -9019,6 +8863,18 @@
       "community_name": "K",
       "file_type": "code",
       "norm_label": "bf()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_ea",
+      "label": "ea()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "K",
+      "file_type": "code",
+      "norm_label": "ea()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
     },
@@ -9107,6 +8963,18 @@
       "source_location": "L1"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_lx",
+      "label": "lx()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "K",
+      "file_type": "code",
+      "norm_label": "lx()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_mr",
       "label": "Mr()",
       "_callable": true,
@@ -9115,6 +8983,18 @@
       "community_name": "K",
       "file_type": "code",
       "norm_label": "mr()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_negative",
+      "label": "negative()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "K",
+      "file_type": "code",
+      "norm_label": "negative()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
     },
@@ -9143,6 +9023,90 @@
       "source_location": "L1"
     },
     {
+      "id": "assets_js_vendor_tailwindcss_qe",
+      "label": "qe()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "K",
+      "file_type": "code",
+      "norm_label": "qe()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_sx",
+      "label": "sx()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "K",
+      "file_type": "code",
+      "norm_label": "sx()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_t",
+      "label": "_t()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "K",
+      "file_type": "code",
+      "norm_label": "_t()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_t_tostring",
+      "label": ".toString()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "K",
+      "file_type": "code",
+      "norm_label": ".tostring()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L34"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_t_walk",
+      "label": ".walk()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "K",
+      "file_type": "code",
+      "norm_label": ".walk()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L34"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_ta",
+      "label": "ta()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "K",
+      "file_type": "code",
+      "norm_label": "ta()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_tn",
+      "label": "tn()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "K",
+      "file_type": "code",
+      "norm_label": "tn()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
       "id": "assets_js_vendor_tailwindcss_ve",
       "label": "ve()",
       "_callable": true,
@@ -9163,6 +9127,42 @@
       "community_name": "K",
       "file_type": "code",
       "norm_label": "wf()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_xf",
+      "label": "Xf()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "K",
+      "file_type": "code",
+      "norm_label": "xf()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_xt",
+      "label": "xt()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "K",
+      "file_type": "code",
+      "norm_label": "xt()",
+      "source_file": "assets/js/vendor/tailwindcss.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "assets_js_vendor_tailwindcss_yf",
+      "label": "Yf()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "K",
+      "file_type": "code",
+      "norm_label": "yf()",
       "source_file": "assets/js/vendor/tailwindcss.js",
       "source_location": "L1"
     },
@@ -11327,7 +11327,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L31",
+      "source_location": "L46",
       "weight": 1.0
     },
     {
@@ -11339,7 +11339,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L35",
+      "source_location": "L50",
       "weight": 1.0
     },
     {
@@ -11351,7 +11351,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L52",
+      "source_location": "L67",
       "weight": 1.0
     },
     {
@@ -11363,7 +11363,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L56",
+      "source_location": "L71",
       "weight": 1.0
     },
     {
@@ -11375,7 +11375,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L60",
+      "source_location": "L75",
       "weight": 1.0
     },
     {
@@ -11387,7 +11387,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L64",
+      "source_location": "L79",
       "weight": 1.0
     },
     {
@@ -11399,7 +11399,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L136",
+      "source_location": "L151",
       "weight": 1.0
     },
     {
@@ -11411,7 +11411,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L222",
+      "source_location": "L237",
       "weight": 1.0
     },
     {
@@ -11423,7 +11423,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L122",
+      "source_location": "L137",
       "weight": 1.0
     },
     {
@@ -11524,6 +11524,18 @@
     },
     {
       "source": "assets_js_hypnotic_canvas_hypnoticstageengine_initevents",
+      "target": "assets_js_hypnotic_canvas_hypnoticstageengine_initshaderprogram",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "assets/js/hypnotic_canvas.js",
+      "source_location": "L182",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_js_hypnotic_canvas_hypnoticstageengine_initevents",
       "target": "assets_js_hypnotic_canvas_hypnoticstageengine_loop",
       "relation": "calls",
       "_origin": "ast",
@@ -11531,7 +11543,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "assets/js/hypnotic_canvas.js",
-      "source_location": "L201",
+      "source_location": "L184",
       "weight": 1.0
     },
     {
@@ -11543,7 +11555,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "assets/js/hypnotic_canvas.js",
-      "source_location": "L235",
+      "source_location": "L250",
       "weight": 1.0
     },
     {
@@ -11555,7 +11567,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "assets/js/hypnotic_canvas.js",
-      "source_location": "L236",
+      "source_location": "L251",
       "weight": 1.0
     },
     {
@@ -11567,7 +11579,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "assets/js/hypnotic_canvas.js",
-      "source_location": "L237",
+      "source_location": "L252",
       "weight": 1.0
     },
     {
@@ -11579,7 +11591,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "assets/js/hypnotic_canvas.js",
-      "source_location": "L239",
+      "source_location": "L254",
       "weight": 1.0
     },
     {
@@ -35508,7 +35520,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L104",
+      "source_location": "L119",
       "weight": 1.0
     },
     {
@@ -35519,7 +35531,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L128",
+      "source_location": "L143",
       "weight": 1.0
     },
     {
@@ -35530,7 +35542,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L208",
+      "source_location": "L223",
       "weight": 1.0
     },
     {
@@ -35541,18 +35553,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L232",
-      "weight": 1.0
-    },
-    {
-      "source": "assets_js_demo_showcase_demoshowcasecontroller",
-      "target": "assets_js_demo_showcase_demoshowcasecontroller_openspecsmodal",
-      "relation": "method",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L266",
+      "source_location": "L247",
       "weight": 1.0
     },
     {
@@ -35568,13 +35569,24 @@
     },
     {
       "source": "assets_js_demo_showcase_demoshowcasecontroller",
+      "target": "assets_js_demo_showcase_demoshowcasecontroller_openspecsmodal",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "assets/js/demo_showcase.js",
+      "source_location": "L281",
+      "weight": 1.0
+    },
+    {
+      "source": "assets_js_demo_showcase_demoshowcasecontroller",
       "target": "assets_js_demo_showcase_demoshowcasecontroller_closespecsmodal",
       "relation": "method",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L272",
+      "source_location": "L287",
       "weight": 1.0
     },
     {
@@ -35596,7 +35608,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "assets/js/demo_showcase.js",
-      "source_location": "L71",
+      "source_location": "L86",
       "weight": 1.0
     },
     {
@@ -35695,7 +35707,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "assets/js/hypnotic_canvas.js",
-      "source_location": "L221",
+      "source_location": "L236",
       "weight": 1.0
     },
     {
@@ -35706,7 +35718,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "assets/js/hypnotic_canvas.js",
-      "source_location": "L232",
+      "source_location": "L247",
       "weight": 1.0
     },
     {
@@ -35717,7 +35729,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "assets/js/hypnotic_canvas.js",
-      "source_location": "L242",
+      "source_location": "L257",
       "weight": 1.0
     },
     {
@@ -35728,7 +35740,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "assets/js/hypnotic_canvas.js",
-      "source_location": "L252",
+      "source_location": "L267",
       "weight": 1.0
     },
     {
@@ -35739,7 +35751,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "assets/js/hypnotic_canvas.js",
-      "source_location": "L453",
+      "source_location": "L489",
       "weight": 1.0
     },
     {
@@ -37406,5 +37418,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "0ec5089cd2587061807b822492864b1837c75a38"
+  "built_at_commit": "828cd2563bc5347c510d68c232548304dd348ef2"
 }

@@ -27,6 +27,21 @@ class DemoShowcaseController {
   init() {
     if (!this.overlay) return;
 
+    // Desbloqueio universal do AudioContext harmônico no primeiro gesto
+    ['click', 'touchstart', 'keydown'].forEach(evt => {
+      document.addEventListener(evt, () => {
+        try {
+          if (!this.audioCtx) {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            if (AudioCtx) this.audioCtx = new AudioCtx();
+          }
+          if (this.audioCtx && this.audioCtx.state === 'suspended') {
+            this.audioCtx.resume().catch(() => {});
+          }
+        } catch (e) {}
+      }, { passive: true, once: true });
+    });
+
     // Iniciar contagem progressiva da Tela Base
     this.startCountdown(4500);
 

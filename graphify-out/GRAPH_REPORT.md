@@ -1,16 +1,16 @@
-# Graph Report - m-c-p---os-magick-ai-demo  (2026-11-12)
+# Graph Report - m-c-p---os-magick-ai-demo  (2026-11-29)
 
 ## Corpus Check
-- 30 files · ~945,620 words
+- 30 files · ~945,722 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 876 nodes · 2307 edges · 71 communities (56 shown, 8 thin omitted)
+- 876 nodes · 2308 edges · 65 communities (49 shown, 9 thin omitted)
 - Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 111 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `0ec5089c`
+- Built from commit: `828cd256`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -30,12 +30,12 @@
 - tailwindcss.js
 - sync
 - replace
-- parse
+- hx
 - gsap.min.js
-- constructor
-- Pf
+- v
+- has
 - r
-- Pl
+- ke
 - ✶ MAGICK A.I — INTERACTIVE SHOWCASE DEMO ✶
 - t
 - package.json
@@ -48,27 +48,21 @@
 - cb
 - Vb
 - add
-- push
+- Ht
 - qr
-- clone
-- _entriesAscending
-- remove
+- ca
+- _set
+- push
 - aa
 - Sh
-- some
-- process
 - gradlew
-- split
+- yo
 - async
 - stringify
 - r
 - MainActivity.java
-- _t
-- decl
-- prefixed
-- normalize
 - group
-- has
+- get
 - i
 - gR
 - jC
@@ -107,15 +101,15 @@
 ## Import Cycles
 - None detected.
 
-## Communities (71 total, 8 thin omitted)
+## Communities (65 total, 9 thin omitted)
 
 ### Community 1 - "Checklist de Execução V.L.A.E.G."
 Cohesion: 0.13
 Nodes (14): 1. Opção 1: Servidores do Caos (Os 40 Servos + Os 4 Diabos), 2. Opção 2: Carregador de Sigilos (Sigil Charging Engine), 3. Opção 3: Cyberdivinação (Cyber Divination Engine), Checklist de Execução V.L.A.E.G., Design System & Estética (V.L.A.E.G. - Estilo), Estrutura das Funcionalidades Principais, Fase 0: Inicialização e Blueprint 🟢, Fase 1: Visão (V) - Estruturação de Dados ⏳ (+6 more)
 
 ### Community 6 - "K"
-Cohesion: 0.23
-Nodes (17): _a(), applyParallelOffset(), Bf(), en(), every(), ex(), Ff(), jf() (+9 more)
+Cohesion: 0.11
+Nodes (29): _a(), applyParallelOffset(), ax(), Bf(), ea(), en(), every(), ex() (+21 more)
 
 ### Community 8 - "1. Esquema de Dados (Data Schemas)"
 Cohesion: 0.29
@@ -135,39 +129,39 @@ Nodes (3): 2026-07-22 - Reestruturação do Cabeçalho Mobile e Teste com Browse
 
 ### Community 12 - "tailwindcss.js"
 Cohesion: 0.03
-Nodes (41): Ak(), ao(), Ba(), bd(), bk(), Bp(), checkMissedSemicolon(), Ck() (+33 more)
+Nodes (38): Ak(), ao(), Ba(), bd(), bk(), Bp(), checkMissedSemicolon(), Ck() (+30 more)
 
 ### Community 13 - "sync"
 Cohesion: 0.21
 Nodes (17): dp(), getAsyncError(), getIterator(), getProxyProcessor(), handleError(), messages(), pp(), prepareVisitors() (+9 more)
 
 ### Community 14 - "replace"
-Cohesion: 0.13
-Nodes (21): addToError(), Jn(), Md(), Nt(), rawBeforeClose(), rawBeforeComment(), rawBeforeDecl(), rawBeforeOpen() (+13 more)
+Cohesion: 0.09
+Nodes (31): addToError(), beforeAfter(), block(), body(), document(), Jn(), Md(), Nt() (+23 more)
 
-### Community 15 - "parse"
-Cohesion: 0.17
-Nodes (17): An(), atrule(), comment(), emptyRule(), end(), endFile(), freeSemicolon(), getPosition() (+9 more)
+### Community 15 - "hx"
+Cohesion: 0.14
+Nodes (18): cx(), dx(), ec(), fx(), gx(), Hs(), hx(), jr() (+10 more)
 
 ### Community 16 - "gsap.min.js"
 Cohesion: 0.06
 Nodes (14): ee(), Kd(), la(), Ld(), ma(), Md(), na(), Od() (+6 more)
 
-### Community 17 - "constructor"
-Cohesion: 0.20
-Nodes (12): constructor(), createTokenizer(), da(), mapResolve(), positionBy(), positionInside(), possible(), prefixeds() (+4 more)
+### Community 17 - "v"
+Cohesion: 0.33
+Nodes (7): arbitraryProperty(), create(), forVariant(), recordVariant(), recordVariants(), tl(), v()
 
-### Community 18 - "Pf"
-Cohesion: 0.15
-Nodes (13): b2(), Cl(), clear(), nn(), ol(), Pf(), Sg(), v2() (+5 more)
+### Community 18 - "has"
+Cohesion: 0.13
+Nodes (17): b2(), Cl(), DC(), has(), Hf(), hk(), Mp(), ol() (+9 more)
 
 ### Community 19 - "r"
 Cohesion: 0.15
 Nodes (20): _a(), ac(), Bo(), db(), ea(), eb(), fa(), ga() (+12 more)
 
-### Community 20 - "Pl"
-Cohesion: 0.18
-Nodes (19): after(), append(), BC(), before(), Co(), E2(), FC(), Gd() (+11 more)
+### Community 20 - "ke"
+Cohesion: 0.33
+Nodes (7): F_(), Fh(), fS(), ke(), lr(), Qo(), Va()
 
 ### Community 21 - "✶ MAGICK A.I — INTERACTIVE SHOWCASE DEMO ✶"
 Cohesion: 0.14
@@ -194,8 +188,8 @@ Cohesion: 0.28
 Nodes (9): Aa(), Animation(), ha(), ja(), Jc(), Lc(), Ra(), Sa() (+1 more)
 
 ### Community 28 - "J"
-Cohesion: 0.14
-Nodes (16): arbitraryProperty(), Bh(), cr(), create(), forVariant(), J(), a(), o() (+8 more)
+Cohesion: 0.22
+Nodes (9): Bh(), cr(), J(), a(), o(), jt(), $o(), Qf() (+1 more)
 
 ### Community 29 - "convertDirection"
 Cohesion: 0.25
@@ -206,28 +200,24 @@ Cohesion: 0.29
 Nodes (7): Ab(), Bb(), cb(), Context(), Ew(), fb(), zb()
 
 ### Community 32 - "add"
-Cohesion: 0.13
-Nodes (26): add(), already(), checkForWarning(), cleanFromUnprefixed(), cleanOtherPrefixes(), cloneBefore(), contain3d(), disabled() (+18 more)
+Cohesion: 0.06
+Nodes (54): add(), l(), o(), already(), au(), c(), calcBefore(), check() (+46 more)
 
-### Community 33 - "push"
-Cohesion: 0.19
-Nodes (16): c2(), cloneDiv(), colorStops(), convert(), El(), f2(), M_(), mg() (+8 more)
+### Community 33 - "Ht"
+Cohesion: 0.67
+Nodes (3): go(), Ht(), sr()
 
 ### Community 34 - "qr"
 Cohesion: 0.33
 Nodes (6): blueGray(), coolGray(), lightBlue(), qr(), trueGray(), warmGray()
 
-### Community 35 - "clone"
-Cohesion: 0.24
-Nodes (14): Jd(), clone(), cloneAfter(), $d(), each(), IS(), jg(), Ld() (+6 more)
+### Community 36 - "_set"
+Cohesion: 0.40
+Nodes (5): _emitEvictions(), _entriesAscending(), _moveToRecent(), resize(), _set()
 
-### Community 36 - "_entriesAscending"
-Cohesion: 0.67
-Nodes (3): _emitEvictions(), _entriesAscending(), resize()
-
-### Community 37 - "remove"
-Cohesion: 0.13
-Nodes (27): as(), check(), dr(), Gl(), I_(), insertAfter(), isHack(), isNot() (+19 more)
+### Community 37 - "push"
+Cohesion: 0.06
+Nodes (79): Jd(), after(), append(), as(), BC(), before(), c2(), Cc() (+71 more)
 
 ### Community 38 - "aa"
 Cohesion: 0.40
@@ -237,21 +227,13 @@ Nodes (5): aa(), ac(), bx(), sn(), wx()
 Cohesion: 0.70
 Nodes (5): Ah(), g_(), jo(), Sh(), y_()
 
-### Community 40 - "some"
-Cohesion: 0.17
-Nodes (13): l(), o(), au(), c(), keys(), L2(), no(), OA() (+5 more)
-
-### Community 41 - "process"
-Cohesion: 0.18
-Nodes (13): beforeAfter(), block(), body(), calcBefore(), cleanBrackets(), document(), maxPrefixed(), process() (+5 more)
-
 ### Community 42 - "gradlew"
 Cohesion: 0.83
 Nodes (3): gradlew script, die(), warn()
 
-### Community 43 - "split"
-Cohesion: 0.18
-Nodes (13): delete(), Fg(), h_(), il(), Ko(), Mo(), O2(), prev() (+5 more)
+### Community 43 - "yo"
+Cohesion: 0.29
+Nodes (8): delete(), h_(), il(), Ko(), prev(), U_(), Uh(), yo()
 
 ### Community 44 - "async"
 Cohesion: 0.67
@@ -262,40 +244,24 @@ Cohesion: 0.18
 Nodes (11): clean(), content(), css(), div(), Eh(), map(), Oh(), prefixName() (+3 more)
 
 ### Community 46 - "r"
-Cohesion: 0.07
-Nodes (43): _2(), Ae(), cx(), cy(), Dl(), dm(), dx(), dy() (+35 more)
+Cohesion: 0.12
+Nodes (24): _2(), Ae(), cy(), Dl(), dy(), error(), fromOffset(), fy() (+16 more)
 
 ### Community 47 - "MainActivity.java"
 Cohesion: 0.47
 Nodes (4): MainActivity, android.os.Bundle, com.getcapacitor.BridgeActivity, Override
 
-### Community 48 - "_t"
-Cohesion: 0.26
-Nodes (10): ax(), ea(), lx(), qe(), sx(), _t(), ta(), tn() (+2 more)
-
-### Community 49 - "decl"
-Cohesion: 0.24
-Nodes (10): decl(), l1(), load(), other(), precheckMissedSemicolon(), preprocess(), spacesFromEnd(), stringFrom() (+2 more)
-
-### Community 50 - "prefixed"
-Cohesion: 0.28
-Nodes (9): isStretch(), _moveToRecent(), old(), prefixed(), prefixer(), regexp(), _set(), V0() (+1 more)
-
-### Community 51 - "normalize"
-Cohesion: 0.29
-Nodes (7): Cc(), markDirty(), normalize(), normalizeUnit(), removeChild(), replaceFirst(), use()
-
 ### Community 52 - "group"
 Cohesion: 0.33
 Nodes (6): group(), otherPrefixes(), parentPrefix(), prefixes(), unprefixed(), withPrefix()
 
-### Community 53 - "has"
-Cohesion: 0.11
-Nodes (27): ca(), cs(), DC(), _deleteIfExpired(), entriesDescending(), F_(), fS(), get() (+19 more)
+### Community 53 - "get"
+Cohesion: 0.23
+Nodes (12): cs(), _deleteIfExpired(), entriesDescending(), get(), _getItemValue(), _getOrDeleteIfExpired(), jh(), _peek() (+4 more)
 
 ### Community 54 - "i"
-Cohesion: 0.13
-Nodes (23): y(), B(), br(), comma(), d2(), i(), E(), ei() (+15 more)
+Cohesion: 0.05
+Nodes (63): y(), An(), atrule(), B(), br(), comma(), comment(), constructor() (+55 more)
 
 ### Community 55 - "gR"
 Cohesion: 1.00
@@ -314,8 +280,8 @@ Cohesion: 0.33
 Nodes (6): Ig(), k2(), Ne(), qg(), Rl(), Y2()
 
 ### Community 59 - "sort"
-Cohesion: 0.20
-Nodes (11): applyVariantOffset(), compare(), Lh(), qh(), QS(), recalculateVariantOffsets(), remapArbitraryVariantOffsets(), select() (+3 more)
+Cohesion: 0.14
+Nodes (15): applyVariantOffset(), compare(), dm(), eE(), hm(), Lh(), qh(), QS() (+7 more)
 
 ### Community 60 - "cm"
 Cohesion: 0.67
@@ -336,16 +302,16 @@ Nodes (6): hh(), Kn(), $p(), V1(), Xn(), z1()
 ## Knowledge Gaps
 - **47 isolated node(s):** `name`, `version`, `description`, `build`, `android:sync` (+42 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 149 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **8 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **9 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `t()` connect `t` to `clone`, `split`, `tailwindcss.js`, `sync`, `r`, `gsap.min.js`, `decl`, `prefixed`, `r`, `Pl`, `normalize`, `i`, `_t`, `cb`, `gk`?**
+- **Why does `t()` connect `t` to `push`, `K`, `yo`, `tailwindcss.js`, `sync`, `r`, `hx`, `gsap.min.js`, `r`, `i`, `cb`, `gk`?**
   _High betweenness centrality (0.123) - this node is a cross-community bridge._
-- **Why does `dr()` connect `remove` to `add`, `clone`, `split`, `tailwindcss.js`, `replace`, `gsap.min.js`, `i`, `_d`?**
+- **Why does `dr()` connect `push` to `add`, `tailwindcss.js`, `replace`, `gsap.min.js`, `i`, `_d`?**
   _High betweenness centrality (0.014) - this node is a cross-community bridge._
-- **Why does `J()` connect `J` to `add`, `push`, `clone`, `remove`, `some`, `tailwindcss.js`, `gsap.min.js`, `_t`, `Pf`, `has`, `i`?**
+- **Why does `J()` connect `J` to `add`, `push`, `K`, `tailwindcss.js`, `hx`, `gsap.min.js`, `v`, `has`, `get`, `i`?**
   _High betweenness centrality (0.007) - this node is a cross-community bridge._
 - **Are the 4 inferred relationships involving `add()` (e.g. with `l()` and `i()`) actually correct?**
   _`add()` has 4 INFERRED edges - model-reasoned connections that need verification._
@@ -353,5 +319,5 @@ _Questions this graph is uniquely positioned to answer:_
   _47 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Checklist de Execução V.L.A.E.G.` be split into smaller, more focused modules?**
   _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
-- **Should `tailwindcss.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.02653854953099977 - nodes in this community are weakly interconnected._
+- **Should `K` be split into smaller, more focused modules?**
+  _Cohesion score 0.11397849462365592 - nodes in this community are weakly interconnected._

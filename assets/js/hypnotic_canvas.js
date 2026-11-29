@@ -170,6 +170,21 @@ class HypnoticStageEngine {
   initEvents() {
     window.addEventListener('resize', () => this.resize());
     if (this.canvas) {
+      this.canvas.addEventListener('webglcontextlost', (e) => {
+        e.preventDefault();
+        if (this.animFrameId) {
+          cancelAnimationFrame(this.animFrameId);
+          this.animFrameId = null;
+        }
+      }, false);
+      this.canvas.addEventListener('webglcontextrestored', () => {
+        this.resize();
+        this.initShaderProgram(this.currentMode);
+        if (this.isActiveView && !document.hidden) {
+          this.loop();
+        }
+      }, false);
+
       const updateMouse = (clientX, clientY) => {
         const rect = this.canvas.getBoundingClientRect();
         if (rect.width > 0 && rect.height > 0) {
@@ -426,18 +441,39 @@ class HypnoticStageEngine {
       `;
     }
 
+    if (this.program) {
+      try {
+        gl.deleteProgram(this.program);
+      } catch (e) {}
+      this.program = null;
+    }
+
     const vs = gl.createShader(gl.VERTEX_SHADER);
     gl.shaderSource(vs, vsSource);
     gl.compileShader(vs);
+    if (!gl.getShaderParameter(vs, gl.COMPILE_STATUS)) {
+      console.warn("VS error:", gl.getShaderInfoLog(vs));
+      return;
+    }
 
     const fs = gl.createShader(gl.FRAGMENT_SHADER);
     gl.shaderSource(fs, fsSource);
     gl.compileShader(fs);
+    if (!gl.getShaderParameter(fs, gl.COMPILE_STATUS)) {
+      console.warn("FS error:", gl.getShaderInfoLog(fs));
+      return;
+    }
 
-    this.program = gl.createProgram();
-    gl.attachShader(this.program, vs);
-    gl.attachShader(this.program, fs);
-    gl.linkProgram(this.program);
+    const prog = gl.createProgram();
+    gl.attachShader(prog, vs);
+    gl.attachShader(prog, fs);
+    gl.linkProgram(prog);
+    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+      console.warn("Link error:", gl.getProgramInfoLog(prog));
+      return;
+    }
+
+    this.program = prog;
     gl.useProgram(this.program);
 
     const vertices = new Float32Array([-1, -1, 1, -1, -1, 1, -1, 1, 1, -1, 1, 1]);
@@ -451,7 +487,7 @@ class HypnoticStageEngine {
   }
 
   loop() {
-    if (!this.gl || !this.program) return;
+    if (!this.gl || !this.program || (this.gl.isContextLost && this.gl.isContextLost())) return;
     const gl = this.gl;
     const elapsed = (performance.now() - this.startTime) * 0.001;
 

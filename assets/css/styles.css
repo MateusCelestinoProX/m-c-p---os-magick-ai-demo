@@ -2067,9 +2067,9 @@ body.view-divination-active .content-container {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(5, 5, 8, 0.88);
-  backdrop-filter: blur(40px) saturate(110%);
-  -webkit-backdrop-filter: blur(40px) saturate(110%);
+  background: rgba(4, 4, 7, 0.92);
+  backdrop-filter: blur(64px) saturate(110%);
+  -webkit-backdrop-filter: blur(64px) saturate(110%);
   padding: 1.5rem;
   overflow-y: auto;
   box-sizing: border-box;

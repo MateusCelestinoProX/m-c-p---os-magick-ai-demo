@@ -60,8 +60,8 @@ class ChaosphereEngine {
   }
 
   resize() {
-    this.width = this.canvas.width = window.innerWidth;
-    this.height = this.canvas.height = window.innerHeight;
+    this.width = this.canvas.width = window.innerWidth || 1280;
+    this.height = this.canvas.height = window.innerHeight || 720;
     this.centerX = this.width / 2;
     this.centerY = this.height / 2;
   }
@@ -235,8 +235,8 @@ class HypnoticStageEngine {
 
   resize() {
     if (!this.canvas || !this.gl) return;
-    const width = this.canvas.clientWidth || 800;
-    const height = this.canvas.clientHeight || 500;
+    const width = this.canvas.clientWidth || window.innerWidth || 800;
+    const height = this.canvas.clientHeight || window.innerHeight || 500;
     // Otimização Mobile Snapdragon 8 Gen 1: limitar DPI a 1.5x reduz em 70% consumo térmico/GPU
     const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
     this.canvas.width = Math.floor(width * dpr);
@@ -351,7 +351,7 @@ class HypnoticStageEngine {
       fsSource = `
         precision highp float;
         uniform vec3 iResolution;
-        uniform vec2 iMouse;
+        uniform vec2 uMouse;
         uniform float iTime;
         varying vec2 vUv;
 
@@ -362,7 +362,7 @@ class HypnoticStageEngine {
 
         void main() {
           vec2 p = (gl_FragCoord.xy - 0.5 * iResolution.xy) / iResolution.y * 30.0;
-          vec2 m = (iMouse - 0.5) * 30.0;
+          vec2 m = (uMouse - 0.5) * 30.0;
           float t = iTime * 0.8;
           
           float mb = 0.0;
@@ -381,7 +381,7 @@ class HypnoticStageEngine {
     } else if (mode === 'splashcursor') {
       fsSource = `
         precision highp float;
-        uniform vec2 iResolution;
+        uniform vec3 iResolution;
         uniform float iTime;
         uniform vec2 uMouse;
         varying vec2 vUv;
@@ -398,7 +398,7 @@ class HypnoticStageEngine {
     } else if (mode === 'prismaticburst') {
       fsSource = `
         precision highp float;
-        uniform vec2 iResolution;
+        uniform vec3 iResolution;
         uniform float iTime;
         uniform vec2 uMouse;
         varying vec2 vUv;
@@ -417,7 +417,7 @@ class HypnoticStageEngine {
     } else { // plasma
       fsSource = `
         precision highp float;
-        uniform vec2 iResolution;
+        uniform vec3 iResolution;
         uniform float iTime;
         uniform vec2 uMouse;
         varying vec2 vUv;
@@ -447,12 +447,19 @@ class HypnoticStageEngine {
       } catch (e) {}
       this.program = null;
     }
+    if (this.vertexBuffer) {
+      try {
+        gl.deleteBuffer(this.vertexBuffer);
+      } catch (e) {}
+      this.vertexBuffer = null;
+    }
 
     const vs = gl.createShader(gl.VERTEX_SHADER);
     gl.shaderSource(vs, vsSource);
     gl.compileShader(vs);
     if (!gl.getShaderParameter(vs, gl.COMPILE_STATUS)) {
       console.warn("VS error:", gl.getShaderInfoLog(vs));
+      gl.deleteShader(vs);
       return;
     }
 
@@ -461,6 +468,8 @@ class HypnoticStageEngine {
     gl.compileShader(fs);
     if (!gl.getShaderParameter(fs, gl.COMPILE_STATUS)) {
       console.warn("FS error:", gl.getShaderInfoLog(fs));
+      gl.deleteShader(vs);
+      gl.deleteShader(fs);
       return;
     }
 
@@ -468,8 +477,11 @@ class HypnoticStageEngine {
     gl.attachShader(prog, vs);
     gl.attachShader(prog, fs);
     gl.linkProgram(prog);
+    gl.deleteShader(vs);
+    gl.deleteShader(fs);
     if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
       console.warn("Link error:", gl.getProgramInfoLog(prog));
+      gl.deleteProgram(prog);
       return;
     }
 
@@ -478,6 +490,7 @@ class HypnoticStageEngine {
 
     const vertices = new Float32Array([-1, -1, 1, -1, -1, 1, -1, 1, 1, -1, 1, 1]);
     const buffer = gl.createBuffer();
+    this.vertexBuffer = buffer;
     gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
     gl.bufferData(gl.ARRAY_BUFFER, vertices, gl.STATIC_DRAW);
 

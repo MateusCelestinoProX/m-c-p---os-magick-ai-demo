@@ -74,11 +74,24 @@ class BackgroundEngine {
     }
   }
 
+  static shuffleList(items, avoidFirst) {
+    const arr = [...items];
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    if (avoidFirst && arr.length > 1 && arr[0] === avoidFirst) {
+      const swapIdx = 1 + Math.floor(Math.random() * (arr.length - 1));
+      [arr[0], arr[swapIdx]] = [arr[swapIdx], arr[0]];
+    }
+    return arr;
+  }
+
   setCategory(categoryName) {
     if (!this.categories[categoryName] || this.categories[categoryName].length === 0) return;
 
     this.currentCategory = categoryName;
-    this.currentImages = this.categories[categoryName];
+    this.currentImages = BackgroundEngine.shuffleList(this.categories[categoryName], this.lastShownImage);
     this.currentIndex = 0;
 
     // Atualizar UI do widget
@@ -139,8 +152,14 @@ class BackgroundEngine {
   showNextImage() {
     if (!this.currentImages.length) return;
 
+    if (this.currentIndex >= this.currentImages.length) {
+      this.currentImages = BackgroundEngine.shuffleList(this.currentImages, this.lastShownImage);
+      this.currentIndex = 0;
+    }
+
     const imgUrl = this.currentImages[this.currentIndex];
-    this.currentIndex = (this.currentIndex + 1) % this.currentImages.length;
+    this.lastShownImage = imgUrl;
+    this.currentIndex += 1;
 
     // Transição cinematica suave usando duas camadas
     if (this.activeLayer === 'A') {

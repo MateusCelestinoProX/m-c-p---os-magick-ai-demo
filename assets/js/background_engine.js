@@ -42,6 +42,7 @@ class BackgroundEngine {
       z-index: 0;
       overflow: hidden;
       pointer-events: none;
+      contain: strict;
     `;
 
     this.container.innerHTML = `
@@ -112,6 +113,7 @@ class BackgroundEngine {
 
     // REGRA: Cada imagem fica 3 segundos e troca cinematicamente
     this.slideshowInterval = setInterval(() => {
+      if (document.hidden) return;
       this.showNextImage();
     }, this.displayDuration);
 
@@ -126,6 +128,7 @@ class BackgroundEngine {
         } else {
           if (!this.slideshowInterval && this.currentImages && this.currentImages.length > 0) {
             this.slideshowInterval = setInterval(() => {
+              if (document.hidden) return;
               this.showNextImage();
             }, this.displayDuration);
           }
@@ -142,6 +145,7 @@ class BackgroundEngine {
       window.addEventListener('modalclose', () => {
         if (!this.slideshowInterval && this.currentImages && this.currentImages.length > 0 && !document.hidden) {
           this.slideshowInterval = setInterval(() => {
+            if (document.hidden) return;
             this.showNextImage();
           }, this.displayDuration);
         }

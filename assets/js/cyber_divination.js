@@ -135,13 +135,14 @@ class CyberDivinationEngine {
     // Ouvir resize e mudança de orientação no Android nativo
     let resizeTimer;
     const onResize = () => {
+      if (typeof document !== 'undefined' && document.hidden) return;
       clearTimeout(resizeTimer);
       resizeTimer = setTimeout(() => {
         this.handleResize();
       }, 50);
     };
 
-    window.addEventListener('resize', onResize);
+    window.addEventListener('resize', onResize, { passive: true });
     window.addEventListener('orientationchange', () => {
       setTimeout(() => this.handleResize(), 100);
       setTimeout(() => this.handleResize(), 300);
@@ -156,14 +157,16 @@ class CyberDivinationEngine {
 
     // ResizeObserver dedicado para o Altar: garante reação imediata a qualquer rotação
     if (typeof ResizeObserver !== 'undefined' && this.deckViewport) {
-      const ro = new ResizeObserver((entries) => {
+      if (this.resizeObserver) this.resizeObserver.disconnect();
+      this.resizeObserver = new ResizeObserver((entries) => {
+        if (typeof document !== 'undefined' && document.hidden) return;
         for (const entry of entries) {
           if (entry.contentRect.width > 60 && entry.contentRect.height > 60) {
             onResize();
           }
         }
       });
-      ro.observe(this.deckViewport);
+      this.resizeObserver.observe(this.deckViewport);
     }
 
     // Ouvir transição de abas (evento viewchange do AppRouter)
@@ -552,9 +555,9 @@ class CyberDivinationEngine {
       const front = document.createElement('div');
       front.className = 'cyber-card-face cyber-card-front';
       front.innerHTML = `
-        <img src="${servant.image || servant.card_image}" alt="${servant.name_pt || servant.name}" loading="eager">
+        <img src="${this.escapeHtml(servant.image || servant.card_image)}" alt="${this.escapeHtml(servant.name_pt || servant.name)}" loading="eager">
         <div class="card-caption" style="font-size: ${captionFontSize}px; height: ${captionHeight}px; line-height: ${captionHeight}px;">
-          ${servant.name_pt || servant.name}
+          ${this.escapeHtml(servant.name_pt || servant.name)}
         </div>
       `;
 
@@ -997,14 +1000,14 @@ class CyberDivinationEngine {
 
       cardResult.innerHTML = `
         <div style="font-family: var(--font-display); font-weight: 800; color: var(--accent-orange); text-transform: uppercase; letter-spacing: 1.2px; font-size: 0.85rem;">
-          ${posTitle}
+          ${this.escapeHtml(posTitle)}
         </div>
 
         <div style="display: flex; gap: 1rem; align-items: center;">
-          <img src="${servant.image || servant.card_image}" alt="${servant.name_pt || servant.name}" style="width: 80px; height: 115px; object-fit: cover; border-radius: var(--radius-sm); border: 1px solid var(--accent-red); flex-shrink: 0;">
+          <img src="${this.escapeHtml(servant.image || servant.card_image)}" alt="${this.escapeHtml(servant.name_pt || servant.name)}" style="width: 80px; height: 115px; object-fit: cover; border-radius: var(--radius-sm); border: 1px solid var(--accent-red); flex-shrink: 0;">
           <div>
-            <h3 style="font-family: var(--font-heading); font-size: 1.25rem; color: #fff; margin-bottom: 0.2rem;">${servant.name_pt || servant.name}</h3>
-            <span style="font-size: 0.82rem; color: var(--accent-yellow); font-weight: 600;">${servant.name || servant.name_en}</span>
+            <h3 style="font-family: var(--font-heading); font-size: 1.25rem; color: #fff; margin-bottom: 0.2rem;">${this.escapeHtml(servant.name_pt || servant.name)}</h3>
+            <span style="font-size: 0.82rem; color: var(--accent-yellow); font-weight: 600;">${this.escapeHtml(servant.name || servant.name_en)}</span>
           </div>
         </div>
 
@@ -1013,7 +1016,7 @@ class CyberDivinationEngine {
             🔮 Significado Divinatório
           </div>
           <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; white-space: pre-line;">
-            ${servant.divination_meaning || servant.divination}
+            ${this.escapeHtml(servant.divination_meaning || servant.divination)}
           </div>
         </div>
 
@@ -1023,7 +1026,7 @@ class CyberDivinationEngine {
             ⚡ Orientação Mágica Integrada
           </div>
           <div style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; white-space: pre-line;">
-            ${servant.magick}
+            ${this.escapeHtml(servant.magick)}
           </div>
         </div>
         ` : ''}
@@ -1127,6 +1130,15 @@ class CyberDivinationEngine {
     if (window.appRouter) {
       window.appRouter.navigateTo('charger');
     }
+  }
+
+  escapeHtml(str) {
+    return String(str ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
   }
 
   updateStatus(title, subtitle) {

@@ -3,6 +3,12 @@
    (Balatro, Ferrofluid, MetaBalls, Plasma, SplashCursor, PrismaticBurst)
    ========================================================================== */
 
+const getMagickOptimizedDPR = () => {
+  if (typeof window === 'undefined') return 0.5;
+  const dpr = window.devicePixelRatio || 1;
+  return Math.min(1.0, dpr > 1.5 ? 0.5 : 0.7);
+};
+
 class ChaosphereEngine {
   constructor(canvasId) {
     this.canvas = document.getElementById(canvasId);
@@ -12,10 +18,32 @@ class ChaosphereEngine {
     this.angle = 0;
     this.isRunning = true;
     this.isActiveView = true;
-    
+    this.isInViewport = true;
+    this.isFocused = typeof document !== 'undefined' && typeof document.hasFocus === 'function' ? document.hasFocus() : true;
+    this.rafId = null;
+    this.lastFrameTime = 0;
+    this.intersectionObserver = null;
+
     this.init();
     this.createParticles();
-    this.animate();
+    this.scheduleNextFrame();
+  }
+
+  canRender() {
+    return this.isRunning && this.isActiveView && this.isInViewport && (typeof document === 'undefined' || !document.hidden);
+  }
+
+  resumeIfAllowed() {
+    if (!this.canRender() || this.rafId !== null) return;
+    this.lastFrameTime = 0;
+    this.scheduleNextFrame();
+  }
+
+  pauseLoop() {
+    if (this.rafId !== null) {
+      cancelAnimationFrame(this.rafId);
+      this.rafId = null;
+    }
   }
 
   init() {
@@ -24,23 +52,45 @@ class ChaosphereEngine {
     document.addEventListener('visibilitychange', () => {
       if (document.hidden) {
         this.isRunning = false;
-      } else {
-        if (!this.isRunning && this.isActiveView) {
-          this.isRunning = true;
-          this.animate();
-        }
+        this.pauseLoop();
+      } else if (this.isActiveView) {
+        this.isRunning = true;
+        this.resumeIfAllowed();
       }
     });
+
+    window.addEventListener('focus', () => {
+      this.isFocused = true;
+      this.resumeIfAllowed();
+    }, { passive: true });
+
+    window.addEventListener('blur', () => {
+      this.isFocused = false;
+    }, { passive: true });
+
+    if (typeof IntersectionObserver !== 'undefined' && this.canvas) {
+      this.intersectionObserver = new IntersectionObserver((entries) => {
+        const entry = entries[0];
+        this.isInViewport = entry ? entry.isIntersecting : true;
+        if (!this.isInViewport) {
+          this.pauseLoop();
+        } else {
+          this.resumeIfAllowed();
+        }
+      }, { threshold: 0.01 });
+      this.intersectionObserver.observe(this.canvas);
+    }
 
     window.addEventListener('viewchange', (e) => {
       this.isActiveView = (e.detail && e.detail.view === 'home');
       if (this.isActiveView) {
-        if (!this.isRunning && !document.hidden) {
+        if (!document.hidden) {
           this.isRunning = true;
-          this.animate();
+          this.resumeIfAllowed();
         }
       } else {
         this.isRunning = false;
+        this.pauseLoop();
         if (this.ctx) {
           this.ctx.clearRect(0, 0, this.width, this.height);
         }
@@ -49,12 +99,13 @@ class ChaosphereEngine {
 
     window.addEventListener('modalopen', () => {
       this.isRunning = false;
+      this.pauseLoop();
     });
 
     window.addEventListener('modalclose', () => {
-      if (this.isActiveView && !document.hidden && !this.isRunning) {
+      if (this.isActiveView && !document.hidden) {
         this.isRunning = true;
-        this.animate();
+        this.resumeIfAllowed();
       }
     });
   }
@@ -124,8 +175,26 @@ class ChaosphereEngine {
     ctx.restore();
   }
 
-  animate() {
-    if (!this.isRunning) return;
+  scheduleNextFrame() {
+    if (!this.canRender()) {
+      this.rafId = null;
+      return;
+    }
+    this.rafId = requestAnimationFrame((now) => this.animate(now));
+  }
+
+  animate(now = performance.now()) {
+    this.rafId = null;
+    if (!this.canRender()) return;
+
+    const focused = typeof document !== 'undefined' && typeof document.hasFocus === 'function' ? document.hasFocus() : this.isFocused;
+    const frameInterval = focused ? (1000 / 30) : 95; // 30 FPS ativo, ~10.5 FPS desfocado
+    if (this.lastFrameTime && (now - this.lastFrameTime) < frameInterval) {
+      this.scheduleNextFrame();
+      return;
+    }
+    this.lastFrameTime = now;
+
     this.ctx.clearRect(0, 0, this.width, this.height);
 
     for (let p of this.particles) {
@@ -146,7 +215,16 @@ class ChaosphereEngine {
     this.drawChaosphere();
     this.angle += 0.004;
 
-    requestAnimationFrame(() => this.animate());
+    this.scheduleNextFrame();
+  }
+
+  destroy() {
+    this.isRunning = false;
+    this.pauseLoop();
+    if (this.intersectionObserver) {
+      this.intersectionObserver.disconnect();
+      this.intersectionObserver = null;
+    }
   }
 }
 
@@ -155,16 +233,38 @@ class HypnoticStageEngine {
   constructor(canvasId) {
     this.canvas = document.getElementById(canvasId);
     if (!this.canvas) return;
-    this.gl = this.canvas.getContext('webgl2') || this.canvas.getContext('webgl');
+    const glOpts = { alpha: true, antialias: false, powerPreference: 'low-power' };
+    this.gl = this.canvas.getContext('webgl2', glOpts) || this.canvas.getContext('webgl', glOpts);
     this.currentMode = 'balatro';
     this.animFrameId = null;
     this.startTime = performance.now();
+    this.lastFrameTime = 0;
     this.mousePos = [0.5, 0.5];
     this.program = null;
     this.isActiveView = false;
     this.pausedByVisibility = false;
+    this.isInViewport = true;
+    this.isFocused = typeof document !== 'undefined' && typeof document.hasFocus === 'function' ? document.hasFocus() : true;
+    this.intersectionObserver = null;
 
     this.initEvents();
+  }
+
+  canRender() {
+    return Boolean(this.gl && this.program && this.isActiveView && !this.pausedByVisibility && this.isInViewport && (typeof document === 'undefined' || !document.hidden));
+  }
+
+  resumeIfAllowed() {
+    if (!this.canRender() || this.animFrameId !== null) return;
+    this.lastFrameTime = 0;
+    this.scheduleNextFrame();
+  }
+
+  pauseLoop() {
+    if (this.animFrameId !== null) {
+      cancelAnimationFrame(this.animFrameId);
+      this.animFrameId = null;
+    }
   }
 
   initEvents() {
@@ -172,18 +272,26 @@ class HypnoticStageEngine {
     if (this.canvas) {
       this.canvas.addEventListener('webglcontextlost', (e) => {
         e.preventDefault();
-        if (this.animFrameId) {
-          cancelAnimationFrame(this.animFrameId);
-          this.animFrameId = null;
-        }
+        this.pauseLoop();
       }, false);
       this.canvas.addEventListener('webglcontextrestored', () => {
         this.resize();
         this.initShaderProgram(this.currentMode);
-        if (this.isActiveView && !document.hidden) {
-          this.loop();
-        }
+        this.resumeIfAllowed();
       }, false);
+
+      if (typeof IntersectionObserver !== 'undefined') {
+        this.intersectionObserver = new IntersectionObserver((entries) => {
+          const entry = entries[0];
+          this.isInViewport = entry ? entry.isIntersecting : true;
+          if (!this.isInViewport) {
+            this.pauseLoop();
+          } else {
+            this.resumeIfAllowed();
+          }
+        }, { threshold: 0.01 });
+        this.intersectionObserver.observe(this.canvas);
+      }
 
       const updateMouse = (clientX, clientY) => {
         const rect = this.canvas.getBoundingClientRect();
@@ -206,29 +314,28 @@ class HypnoticStageEngine {
     document.addEventListener('visibilitychange', () => {
       if (document.hidden) {
         this.pausedByVisibility = true;
-        if (this.animFrameId) {
-          cancelAnimationFrame(this.animFrameId);
-          this.animFrameId = null;
-        }
+        this.pauseLoop();
       } else {
         this.pausedByVisibility = false;
-        if (this.program && !this.animFrameId && this.isActiveView) {
-          this.loop();
-        }
+        this.resumeIfAllowed();
       }
     });
+
+    window.addEventListener('focus', () => {
+      this.isFocused = true;
+      this.resumeIfAllowed();
+    }, { passive: true });
+
+    window.addEventListener('blur', () => {
+      this.isFocused = false;
+    }, { passive: true });
 
     window.addEventListener('viewchange', (e) => {
       this.isActiveView = (e.detail && e.detail.view === 'charger');
       if (!this.isActiveView) {
-        if (this.animFrameId) {
-          cancelAnimationFrame(this.animFrameId);
-          this.animFrameId = null;
-        }
+        this.pauseLoop();
       } else {
-        if (this.program && !this.animFrameId && !document.hidden) {
-          this.loop();
-        }
+        this.resumeIfAllowed();
       }
     });
   }
@@ -237,10 +344,9 @@ class HypnoticStageEngine {
     if (!this.canvas || !this.gl) return;
     const width = this.canvas.clientWidth || window.innerWidth || 800;
     const height = this.canvas.clientHeight || window.innerHeight || 500;
-    // Otimização Mobile Snapdragon 8 Gen 1: limitar DPI a 1.5x reduz em 70% consumo térmico/GPU
-    const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-    this.canvas.width = Math.floor(width * dpr);
-    this.canvas.height = Math.floor(height * dpr);
+    const dpr = getMagickOptimizedDPR();
+    this.canvas.width = Math.max(1, Math.floor(width * dpr));
+    this.canvas.height = Math.max(1, Math.floor(height * dpr));
     this.gl.viewport(0, 0, this.canvas.width, this.canvas.height);
   }
 
@@ -251,16 +357,26 @@ class HypnoticStageEngine {
     this.resize();
     this.initShaderProgram(mode);
     this.startTime = performance.now();
-    this.loop();
+    this.lastFrameTime = 0;
+    this.scheduleNextFrame();
   }
 
   stop() {
-    if (this.animFrameId) {
-      cancelAnimationFrame(this.animFrameId);
-      this.animFrameId = null;
-    }
+    this.pauseLoop();
     if (this.gl) {
       this.gl.clear(this.gl.COLOR_BUFFER_BIT);
+    }
+  }
+
+  destroy() {
+    this.stop();
+    if (this.intersectionObserver) {
+      this.intersectionObserver.disconnect();
+      this.intersectionObserver = null;
+    }
+    if (this.gl) {
+      const loseCtx = this.gl.getExtension('WEBGL_lose_context');
+      if (loseCtx) loseCtx.loseContext();
     }
   }
 
@@ -441,56 +557,22 @@ class HypnoticStageEngine {
       `;
     }
 
-    if (this.program) {
-      try {
-        gl.deleteProgram(this.program);
-      } catch (e) {}
-      this.program = null;
-    }
-    if (this.vertexBuffer) {
-      try {
-        gl.deleteBuffer(this.vertexBuffer);
-      } catch (e) {}
-      this.vertexBuffer = null;
-    }
-
     const vs = gl.createShader(gl.VERTEX_SHADER);
     gl.shaderSource(vs, vsSource);
     gl.compileShader(vs);
-    if (!gl.getShaderParameter(vs, gl.COMPILE_STATUS)) {
-      console.warn("VS error:", gl.getShaderInfoLog(vs));
-      gl.deleteShader(vs);
-      return;
-    }
 
     const fs = gl.createShader(gl.FRAGMENT_SHADER);
     gl.shaderSource(fs, fsSource);
     gl.compileShader(fs);
-    if (!gl.getShaderParameter(fs, gl.COMPILE_STATUS)) {
-      console.warn("FS error:", gl.getShaderInfoLog(fs));
-      gl.deleteShader(vs);
-      gl.deleteShader(fs);
-      return;
-    }
 
-    const prog = gl.createProgram();
-    gl.attachShader(prog, vs);
-    gl.attachShader(prog, fs);
-    gl.linkProgram(prog);
-    gl.deleteShader(vs);
-    gl.deleteShader(fs);
-    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
-      console.warn("Link error:", gl.getProgramInfoLog(prog));
-      gl.deleteProgram(prog);
-      return;
-    }
-
-    this.program = prog;
+    this.program = gl.createProgram();
+    gl.attachShader(this.program, vs);
+    gl.attachShader(this.program, fs);
+    gl.linkProgram(this.program);
     gl.useProgram(this.program);
 
     const vertices = new Float32Array([-1, -1, 1, -1, -1, 1, -1, 1, 1, -1, 1, 1]);
     const buffer = gl.createBuffer();
-    this.vertexBuffer = buffer;
     gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
     gl.bufferData(gl.ARRAY_BUFFER, vertices, gl.STATIC_DRAW);
 
@@ -499,10 +581,28 @@ class HypnoticStageEngine {
     gl.vertexAttribPointer(posAttr, 2, gl.FLOAT, false, 0, 0);
   }
 
-  loop() {
-    if (!this.gl || !this.program || (this.gl.isContextLost && this.gl.isContextLost())) return;
+  scheduleNextFrame() {
+    if (!this.canRender()) {
+      this.animFrameId = null;
+      return;
+    }
+    this.animFrameId = requestAnimationFrame((now) => this.loop(now));
+  }
+
+  loop(now = performance.now()) {
+    this.animFrameId = null;
+    if (!this.canRender()) return;
+
+    const focused = typeof document !== 'undefined' && typeof document.hasFocus === 'function' ? document.hasFocus() : this.isFocused;
+    const frameInterval = focused ? (1000 / 30) : 95; // 30 FPS ativo, ~10.5 FPS desfocado
+    if (this.lastFrameTime && (now - this.lastFrameTime) < frameInterval) {
+      this.scheduleNextFrame();
+      return;
+    }
+    this.lastFrameTime = now;
+
     const gl = this.gl;
-    const elapsed = (performance.now() - this.startTime) * 0.001;
+    const elapsed = (now - this.startTime) * 0.001;
 
     gl.useProgram(this.program);
 
@@ -520,6 +620,6 @@ class HypnoticStageEngine {
 
     gl.drawArrays(gl.TRIANGLES, 0, 6);
 
-    this.animFrameId = requestAnimationFrame(() => this.loop());
+    this.scheduleNextFrame();
   }
 }
